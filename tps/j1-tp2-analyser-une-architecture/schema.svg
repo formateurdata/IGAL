@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 580" width="1290" height="580">
+<defs><marker id="fleche" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111111"/></marker></defs>
+<rect x="0" y="0" width="1290" height="580" fill="white"/>
+<rect x="15" y="40" width="960" height="520" fill="none" stroke="#555555" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="30" y="64" font-family="Charter, Georgia, serif" font-size="14" text-anchor="start" fill="#555555" font-style="italic">Système d'information de l'exploitant</text>
+<rect x="1005" y="200" width="270" height="190" fill="none" stroke="#555555" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="1020" y="224" font-family="Charter, Georgia, serif" font-size="14" text-anchor="start" fill="#555555" font-style="italic">Fournisseur de modèles</text>
+<text x="1020" y="378" font-family="Charter, Georgia, serif" font-size="13" text-anchor="start" fill="#555555" font-style="italic">région de traitement : non précisée</text>
+<rect x="40" y="90" width="230" height="80" rx="4" fill="white" stroke="#111111" stroke-width="1.5"/>
+<text x="155.0" y="134.0" font-family="Charter, Georgia, serif" font-size="15" text-anchor="middle" fill="#111111" font-weight="bold">Tablettes des techniciens</text>
+<rect x="380" y="90" width="230" height="80" rx="4" fill="white" stroke="#111111" stroke-width="1.5"/>
+<text x="495.0" y="125.0" font-family="Charter, Georgia, serif" font-size="15" text-anchor="middle" fill="#111111" font-weight="bold">Traitement de nuit</text>
+<text x="495.0" y="143.0" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">chaque jour à 2 h</text>
+<rect x="720" y="90" width="230" height="80" rx="4" fill="white" stroke="#111111" stroke-width="1.5"/>
+<text x="835.0" y="116.0" font-family="Charter, Georgia, serif" font-size="15" text-anchor="middle" fill="#111111" font-weight="bold">Portail des chefs d'équipe</text>
+<text x="835.0" y="134.0" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">synthèses du matin</text>
+<text x="835.0" y="152.0" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">et synthèses à la demande</text>
+<rect x="40" y="270" width="230" height="80" rx="4" fill="white" stroke="#111111" stroke-width="1.5"/>
+<text x="155.0" y="305.0" font-family="Charter, Georgia, serif" font-size="15" text-anchor="middle" fill="#111111" font-weight="bold">Dépôt des rapports</text>
+<text x="155.0" y="323.0" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">PDF, 3 pages en moyenne</text>
+<rect x="380" y="270" width="230" height="80" rx="4" fill="white" stroke="#111111" stroke-width="1.5"/>
+<text x="495.0" y="296.0" font-family="Charter, Georgia, serif" font-size="15" text-anchor="middle" fill="#111111" font-weight="bold">Service de synthèse</text>
+<text x="495.0" y="314.0" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">prompt, appel au modèle,</text>
+<text x="495.0" y="332.0" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">extraction des statuts</text>
+<rect x="1030" y="270" width="220" height="80" rx="4" fill="#E6E6E6" stroke="#111111" stroke-width="1.5"/>
+<text x="1140.0" y="305.0" font-family="Charter, Georgia, serif" font-size="15" text-anchor="middle" fill="#111111" font-weight="bold">API du fournisseur</text>
+<text x="1140.0" y="323.0" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">modèle « dernière version »</text>
+<rect x="40" y="450" width="230" height="80" rx="4" fill="white" stroke="#111111" stroke-width="1.5"/>
+<text x="155.0" y="485.0" font-family="Charter, Georgia, serif" font-size="15" text-anchor="middle" fill="#111111" font-weight="bold">GMAO</text>
+<text x="155.0" y="503.0" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">ordres de travail</text>
+<rect x="380" y="450" width="230" height="80" rx="4" fill="white" stroke="#111111" stroke-width="1.5"/>
+<text x="495.0" y="476.0" font-family="Charter, Georgia, serif" font-size="15" text-anchor="middle" fill="#111111" font-weight="bold">Outil de mise à jour</text>
+<text x="495.0" y="494.0" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">de la GMAO</text>
+<text x="495.0" y="512.0" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">compte de service administrateur</text>
+<rect x="720" y="450" width="230" height="80" rx="4" fill="white" stroke="#111111" stroke-width="1.5"/>
+<text x="835.0" y="485.0" font-family="Charter, Georgia, serif" font-size="15" text-anchor="middle" fill="#111111" font-weight="bold">Journal</text>
+<text x="835.0" y="503.0" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">prompts et réponses complets</text>
+<line x1="155" y1="170" x2="155" y2="270" stroke="#111111" stroke-width="1.4" marker-end="url(#fleche)"/>
+<text x="165" y="225" font-family="Charter, Georgia, serif" font-size="13" text-anchor="start" fill="#555555">rapports PDF</text>
+<line x1="495" y1="170" x2="495" y2="270" stroke="#111111" stroke-width="1.4" marker-end="url(#fleche)"/>
+<text x="505" y="225" font-family="Charter, Georgia, serif" font-size="13" text-anchor="start" fill="#555555">un appel par rame</text>
+<line x1="270" y1="310" x2="380" y2="310" stroke="#111111" stroke-width="1.4" marker-end="url(#fleche)"/>
+<text x="325" y="280" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">rapports du jour</text>
+<text x="325" y="296" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">+ historique</text>
+<line x1="610" y1="310" x2="1030" y2="310" stroke="#111111" stroke-width="1.4" marker-start="url(#fleche)" marker-end="url(#fleche)"/>
+<text x="790" y="300" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">prompt : consignes, rapports PDF, historique</text>
+<text x="790" y="330" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">synthèse et statuts des ordres de travail</text>
+<line x1="610" y1="270" x2="720" y2="170" stroke="#111111" stroke-width="1.4" marker-start="url(#fleche)" marker-end="url(#fleche)"/>
+<text x="672" y="238" font-family="Charter, Georgia, serif" font-size="13" text-anchor="start" fill="#555555">synthèses</text>
+<line x1="495" y1="350" x2="495" y2="450" stroke="#111111" stroke-width="1.4" marker-end="url(#fleche)"/>
+<text x="505" y="405" font-family="Charter, Georgia, serif" font-size="13" text-anchor="start" fill="#555555">statuts extraits</text>
+<line x1="380" y1="490" x2="270" y2="490" stroke="#111111" stroke-width="1.4" marker-end="url(#fleche)"/>
+<text x="325" y="470" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">clôture ou</text>
+<text x="325" y="486" font-family="Charter, Georgia, serif" font-size="13" text-anchor="middle" fill="#555555">report des OT</text>
+<line x1="610" y1="350" x2="720" y2="450" stroke="#111111" stroke-width="1.4" marker-end="url(#fleche)"/>
+<text x="672" y="392" font-family="Charter, Georgia, serif" font-size="13" text-anchor="start" fill="#555555">chaque appel</text>
+</svg>

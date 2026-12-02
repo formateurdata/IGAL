@@ -1,0 +1,6 @@
+Subject: inspection of brake discs on regional trainsets.
+This procedure applies to all trainsets during the level 2 inspection, every 25,000 kilometres or every three months, whichever comes first.
+Before any work, the technician locks out the trainset, fits the wheel chocks, checks that the overhead line is de-energised and records the work order in the CMMS.
+Measure the thickness of each disc at three points using the calibrated dial gauge. If the thickness is below the minimum value given on the technical sheet, the disc must be replaced before the trainset returns to service.
+Look for radial cracks and signs of overheating. Any crack longer than 20 millimetres requires the trainset to be taken out of service and the maintenance manager to be informed immediately.
+Record the measurements, the anomalies found and the parts replaced in the intervention report, then have the report approved by the team leader.

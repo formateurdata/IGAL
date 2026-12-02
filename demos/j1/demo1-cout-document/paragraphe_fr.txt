@@ -1,0 +1,6 @@
+Objet : contrôle des disques de frein des rames régionales.
+Cette procédure s'applique à toutes les rames lors de la visite de niveau 2, tous les 25 000 kilomètres ou tous les trois mois, selon la première échéance atteinte.
+Avant toute intervention, le technicien consigne la rame, pose les cales, vérifie l'absence de tension sur la caténaire et renseigne l'ordre de travail dans la GMAO.
+Mesurer l'épaisseur de chaque disque en trois points à l'aide du comparateur étalonné. Si l'épaisseur est inférieure à la cote minimale indiquée sur la fiche technique, le disque doit être remplacé avant la remise en service.
+Rechercher les fissures radiales et les traces de surchauffe. Toute fissure dépassant 20 millimètres impose l'immobilisation de la rame et l'information immédiate du responsable de la maintenance.
+Consigner les mesures, les anomalies constatées et les pièces remplacées dans le rapport d'intervention, puis faire valider le rapport par le chef d'équipe.

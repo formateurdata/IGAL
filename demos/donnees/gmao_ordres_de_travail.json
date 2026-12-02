@@ -1,0 +1,21 @@
+{
+  "description": "Extrait fictif de la GMAO de l'exploitant ferroviaire, créé pour la formation Architecte IA générative",
+  "ordres_de_travail": [
+    {
+      "ordre_de_travail": "OT-2026-0871",
+      "rame": 12,
+      "type": "Visite de niveau 2",
+      "statut": "reporté",
+      "motif": "Capteur de vitesse CV-2210 en commande, livraison annoncée le 21 novembre 2026",
+      "rapport": "RI-2026-0871"
+    },
+    {
+      "ordre_de_travail": "OT-2026-0874",
+      "rame": 7,
+      "type": "Contrôle après freinage d'urgence",
+      "statut": "terminé",
+      "motif": "",
+      "rapport": "RI-2026-0874"
+    }
+  ]
+}
