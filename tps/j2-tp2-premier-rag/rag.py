@@ -56,12 +56,15 @@ def collection():
     try:
         return chromadb.PersistentClient(path=str(o.INDEX)).get_collection(o.COLLECTION)
     except chromadb.errors.NotFoundError:
-        o.arreter("l'index n'existe pas : lancez d'abord « uv run python rag.py indexer ».")
+        o.arreter(
+            "l'index n'existe pas : lancez d'abord « uv run python rag.py indexer »."
+        )
 
 
 # ---------------------------------------------------------------------------
 # Bloc 1 · À compléter : vectoriser
 # ---------------------------------------------------------------------------
+
 
 def vectoriser(textes, taille_lot=100):
     """Les vecteurs des textes, calculés par lots de `taille_lot` textes.
@@ -71,13 +74,20 @@ def vectoriser(textes, taille_lot=100):
     .embedding ; et .usage.total_tokens, le nombre de tokens facturés.
 
     Renvoie un couple : (la liste des vecteurs, le total des tokens facturés)."""
-    # À compléter
-    raise NotImplementedError("vectoriser")
+    vecteurs, tokens = [], 0
+    for debut in range(0, len(textes), taille_lot):
+        reponse = client().embeddings.create(
+            model=EMBEDDINGS, input=textes[debut : debut + taille_lot]
+        )
+        vecteurs += [d.embedding for d in reponse.data]
+        tokens += reponse.usage.total_tokens
+    return vecteurs, tokens
 
 
 # ---------------------------------------------------------------------------
 # Bloc 2 · À compléter : ranger dans ChromaDB
 # ---------------------------------------------------------------------------
+
 
 def indexer(liste_extraits, vecteurs):
     """Range les extraits dans la collection o.COLLECTION (« corpus ») d'une base ChromaDB
@@ -91,13 +101,28 @@ def indexer(liste_extraits, vecteurs):
     - collection.add(ids=..., embeddings=..., documents=..., metadatas=...) : l'identifiant,
       le vecteur, le texte, et les métadonnées, c'est-à-dire toutes les autres clés de
       l'extrait (ChromaDB refuse une valeur None : ne la mettez pas)."""
-    # À compléter
-    raise NotImplementedError("indexer")
+    base = chromadb.PersistentClient(path=str(o.INDEX))
+    if o.COLLECTION in [c.name for c in base.list_collections()]:
+        base.delete_collection(o.COLLECTION)
+    corpus = base.create_collection(
+        o.COLLECTION, configuration={"hnsw": {"space": "cosine"}}
+    )
+    corpus.add(
+        ids=[e["id"] for e in liste_extraits],
+        embeddings=vecteurs,
+        documents=[e["texte"] for e in liste_extraits],
+        metadatas=[
+            {k: v for k, v in e.items() if k not in ("id", "texte") and v is not None}
+            for e in liste_extraits
+        ],
+    )
+    return corpus
 
 
 # ---------------------------------------------------------------------------
 # Bloc 3 · À compléter : chercher, avec le filtre de la slide S16
 # ---------------------------------------------------------------------------
+
 
 def chercher(question, habilitations, k=5, filtrer=True):
     """Les k extraits les plus proches de la question.
@@ -111,13 +136,25 @@ def chercher(question, habilitations, k=5, filtrer=True):
     res["ids"][0], res["documents"][0], res["metadatas"][0], res["distances"][0].
     Renvoie une liste de dictionnaires, du plus proche au moins proche : les métadonnées,
     plus "id", "texte" et "score", la similarité cosinus, égale à 1 - distance."""
-    # À compléter
-    raise NotImplementedError("chercher")
+    vecteur = vectoriser([question])[0][0]
+    where = (
+        {"$and": [{"statut": "en vigueur"}, {"droits": {"$in": habilitations}}]}
+        if filtrer
+        else None
+    )
+    res = collection().query(query_embeddings=[vecteur], n_results=k, where=where)
+    return [
+        {**m, "id": i, "texte": t, "score": 1 - d}
+        for i, t, m, d in zip(
+            res["ids"][0], res["documents"][0], res["metadatas"][0], res["distances"][0]
+        )
+    ]
 
 
 # ---------------------------------------------------------------------------
 # Bloc 4 · À compléter : répondre, avec le prompt de la slide S19
 # ---------------------------------------------------------------------------
+
 
 def repondre(question, liste_extraits):
     """La réponse du modèle, à partir des extraits trouvés.
@@ -136,13 +173,20 @@ def repondre(question, liste_extraits):
       (.input_tokens, .output_tokens).
 
     Renvoie un couple : (le texte de la réponse, l'usage)."""
-    # À compléter
-    raise NotImplementedError("repondre")
+    blocs = "\n\n".join(
+        f'<extrait ref="{o.reference(e)}">\n{o.sans_balise(e["texte"])}\n</extrait>'
+        for e in liste_extraits
+    )
+    reponse = client().responses.create(
+        model=o.modele(), instructions=PROMPT, input=f"{blocs}\n\nQuestion : {question}"
+    )
+    return reponse.output_text, reponse.usage
 
 
 # ---------------------------------------------------------------------------
 # Bloc 5 · À compléter : la recherche hybride (slide S15)
 # ---------------------------------------------------------------------------
+
 
 def mots(texte):
     """Les mots d'un texte, en minuscules, pour BM25. Le tiret est gardé à l'intérieur
@@ -163,13 +207,27 @@ def chercher_hybride(question, habilitations, k=5, filtrer=True, profondeur=20):
 
     Renvoie les k meilleurs extraits, au même format que chercher(), avec "score" égal au
     score de fusion."""
-    # À compléter
-    raise NotImplementedError("chercher_hybride")
+    autorises = [
+        e
+        for e in extraits()
+        if not filtrer or (e["statut"] == "en vigueur" and e["droits"] in habilitations)
+    ]
+    scores = BM25Okapi([mots(e["texte"]) for e in autorises]).get_scores(mots(question))
+    ordre = sorted(range(len(autorises)), key=lambda i: -scores[i])
+    lexical = [autorises[i] for i in ordre if scores[i] > 0][:profondeur]
+    vectoriel = chercher(question, habilitations, profondeur, filtrer)
+    fusion = {}
+    for classement in (vectoriel, lexical):
+        for rang, e in enumerate(classement, start=1):
+            entree = fusion.setdefault(e["id"], {**e, "score": 0.0})
+            entree["score"] += 1 / (60 + rang)
+    return sorted(fusion.values(), key=lambda e: -e["score"])[:k]
 
 
 # ---------------------------------------------------------------------------
 # Fourni : les commandes et la mesure
 # ---------------------------------------------------------------------------
+
 
 def rechercher(args, question, k=5):
     fonction = chercher_hybride if args.hybride else chercher
@@ -179,7 +237,9 @@ def rechercher(args, question, k=5):
 def afficher(resultats):
     for rang, e in enumerate(resultats, start=1):
         debut = " ".join(e["texte"].split())[:70]
-        print(f"  {rang}. {e['score']:.3f}  {o.reference(e):30} {e['statut']:11} {e['droits']:12} {debut}")
+        print(
+            f"  {rang}. {e['score']:.3f}  {o.reference(e):30} {e['statut']:11} {e['droits']:12} {debut}"
+        )
 
 
 def cmd_indexer(args):
@@ -187,16 +247,24 @@ def cmd_indexer(args):
     vecteurs, tokens = vectoriser([e["texte"] for e in liste])
     indexer(liste, vecteurs)
     cout = tokens * CONFIG["prix_embeddings"] / 1e6
-    print(f"{len(liste)} extraits vectorisés par {EMBEDDINGS} ({CONFIG['fournisseur']}) : "
-          f"vecteurs de {len(vecteurs[0])} nombres.")
-    print(f"{tokens} tokens facturés, soit {cout:.5f} $ (à {CONFIG['prix_embeddings']} $ le million).")
-    print(f"Collection « {o.COLLECTION} » rangée dans {o.INDEX.relative_to(o.TPS)}/ : "
-          f"{collection().count()} extraits.")
+    print(
+        f"{len(liste)} extraits vectorisés par {EMBEDDINGS} ({CONFIG['fournisseur']}) : "
+        f"vecteurs de {len(vecteurs[0])} nombres."
+    )
+    print(
+        f"{tokens} tokens facturés, soit {cout:.5f} $ (à {CONFIG['prix_embeddings']} $ le million)."
+    )
+    print(
+        f"Collection « {o.COLLECTION} » rangée dans {o.INDEX.relative_to(o.TPS)}/ : "
+        f"{collection().count()} extraits."
+    )
 
 
 def cmd_chercher(args):
-    print(f"Profil {args.profil} : {', '.join(o.PROFILS[args.profil])}"
-          f"{' · sans filtre' if args.sans_filtre else ''}{' · hybride' if args.hybride else ''}\n")
+    print(
+        f"Profil {args.profil} : {', '.join(o.PROFILS[args.profil])}"
+        f"{' · sans filtre' if args.sans_filtre else ''}{' · hybride' if args.hybride else ''}\n"
+    )
     afficher(rechercher(args, args.question))
 
 
@@ -210,9 +278,11 @@ def cmd_repondre(args):
 
 
 def cmd_mesurer(args):
-    print(f"Recherche {'hybride' if args.hybride else 'vectorielle'}"
-          f"{', sans filtre' if args.sans_filtre else ', filtrée'}. "
-          "Chaque question est posée avec le profil que demande sa preuve.\n")
+    print(
+        f"Recherche {'hybride' if args.hybride else 'vectorielle'}"
+        f"{', sans filtre' if args.sans_filtre else ', filtrée'}. "
+        "Chaque question est posée avec le profil que demande sa preuve.\n"
+    )
     dans_les_5, avec_preuve = 0, 0
     for q in o.questions():
         profil = "securite" if q["droits_requis"] == "sécurité" else "technicien"
@@ -220,11 +290,20 @@ def cmd_mesurer(args):
         resultats = rechercher(args, q["question"], k=20)
         if not q["preuve"]:
             premier = resultats[0]
-            print(f"  {q['id']}  {'pas de preuve attendue':22} premier résultat : "
-                  f"{o.reference(premier)}, score {premier['score']:.3f}")
+            print(
+                f"  {q['id']}  {'pas de preuve attendue':22} premier résultat : "
+                f"{o.reference(premier)}, score {premier['score']:.3f}"
+            )
             continue
         avec_preuve += 1
-        rang = next((r for r, e in enumerate(resultats, start=1) if o.contient_preuve(e, q["preuve"])), None)
+        rang = next(
+            (
+                r
+                for r, e in enumerate(resultats, start=1)
+                if o.contient_preuve(e, q["preuve"])
+            ),
+            None,
+        )
         dans_les_5 += rang is not None and rang <= 5
         lu = f"rang {rang}" if rang else "absente des 20"
         print(f"  {q['id']}  {lu:22} {profil:11} {q['question']}")
@@ -234,10 +313,14 @@ def cmd_mesurer(args):
 def main():
     parseur = argparse.ArgumentParser(description="TP 2 : le premier RAG complet")
     sous = parseur.add_subparsers(dest="commande", required=True)
-    sous.add_parser("indexer", help="vectoriser extraits.jsonl et ranger les vecteurs dans index/")
-    for nom, aide in (("chercher", "les 5 extraits les plus proches"),
-                      ("repondre", "la réponse, avec ses références"),
-                      ("mesurer", "le rang de la preuve de chaque question de référence")):
+    sous.add_parser(
+        "indexer", help="vectoriser extraits.jsonl et ranger les vecteurs dans index/"
+    )
+    for nom, aide in (
+        ("chercher", "les 5 extraits les plus proches"),
+        ("repondre", "la réponse, avec ses références"),
+        ("mesurer", "le rang de la preuve de chaque question de référence"),
+    ):
         p = sous.add_parser(nom, help=aide)
         if nom != "mesurer":
             p.add_argument("question")
@@ -246,8 +329,12 @@ def main():
         p.add_argument("--hybride", action="store_true")
     args = parseur.parse_args()
     try:
-        {"indexer": cmd_indexer, "chercher": cmd_chercher,
-         "repondre": cmd_repondre, "mesurer": cmd_mesurer}[args.commande](args)
+        {
+            "indexer": cmd_indexer,
+            "chercher": cmd_chercher,
+            "repondre": cmd_repondre,
+            "mesurer": cmd_mesurer,
+        }[args.commande](args)
     except NotImplementedError as e:
         o.arreter(f"la fonction {e} est à compléter.")
 
