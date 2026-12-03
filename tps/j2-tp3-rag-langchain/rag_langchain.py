@@ -56,27 +56,39 @@ def embeddings():
     # check_embedding_ctx_length=False : envoyer les textes tels quels, comme le TP 2.
     # Par défaut, langchain-openai découpe chaque texte en tokens avec tiktoken et envoie
     # leurs identifiants à la place du texte : une autre requête que celle du TP 2.
-    return OpenAIEmbeddings(model=c["embeddings"], api_key=c["cle"], base_url=c["base_url"],
-                            check_embedding_ctx_length=False)
+    return OpenAIEmbeddings(
+        model=c["embeddings"],
+        api_key=c["cle"],
+        base_url=c["base_url"],
+        check_embedding_ctx_length=False,
+    )
 
 
 def modele():
     """Le modèle de conversation, par l'API Responses (OpenRouter), comme au TP 2."""
     c = o.config()
-    return init_chat_model(o.modele(), model_provider="openai", api_key=c["cle"],
-                           base_url=c["base_url"], use_responses_api=True)
+    return init_chat_model(
+        o.modele(),
+        model_provider="openai",
+        api_key=c["cle"],
+        base_url=c["base_url"],
+        use_responses_api=True,
+    )
 
 
 def bloc_extraits(documents):
     """Les extraits délimités, avec leur référence, comme au TP 2 : le texte passe par
     o.sans_balise, pour qu'un document ne ferme pas lui-même sa délimitation."""
-    return "\n\n".join(f'<extrait ref="{o.reference(d.metadata)}">\n{o.sans_balise(d.page_content)}\n</extrait>'
-                       for d in documents)
+    return "\n\n".join(
+        f'<extrait ref="{o.reference(d.metadata)}">\n{o.sans_balise(d.page_content)}\n</extrait>'
+        for d in documents
+    )
 
 
 # ---------------------------------------------------------------------------
 # Bloc 1 · À compléter : la collection du TP 2, comme retriever filtré
 # ---------------------------------------------------------------------------
+
 
 def retriever(habilitations, k=5):
     """Un retriever LangChain sur la collection ChromaDB du TP 2.
@@ -89,20 +101,32 @@ def retriever(habilitations, k=5):
 
     Le retriever s'utilise avec .invoke(question) : il renvoie une liste de Document,
     avec .page_content (le texte) et .metadata (les métadonnées de l'extrait)."""
-    # À compléter
-    raise NotImplementedError("retriever")
+    base = Chroma(
+        collection_name=o.COLLECTION,
+        persist_directory=str(o.INDEX),
+        embedding_function=embeddings(),
+        create_collection_if_not_exists=False,
+    )
+    filtre = {"$and": [{"statut": "en vigueur"}, {"droits": {"$in": habilitations}}]}
+    return base.as_retriever(search_kwargs={"k": k, "filter": filtre})
 
 
 # ---------------------------------------------------------------------------
 # Bloc 2 · À compléter : la chaîne, avec une sortie structurée
 # ---------------------------------------------------------------------------
 
+
 class Reponse(BaseModel):
     """La forme imposée à la réponse du modèle."""
+
     reponse: str = Field(description="La réponse, ou « Aucune preuve trouvée. »")
-    citations: list[str] = Field(description="Les références des extraits utilisés, "
-                                             "par exemple « PR-MAINT-0412 v3 § 6 »")
-    preuve_trouvee: bool = Field(description="Vrai si au moins un extrait répond à la question")
+    citations: list[str] = Field(
+        description="Les références des extraits utilisés, "
+        "par exemple « PR-MAINT-0412 v3 § 6 »"
+    )
+    preuve_trouvee: bool = Field(
+        description="Vrai si au moins un extrait répond à la question"
+    )
 
 
 def repondre(question, habilitations):
@@ -115,20 +139,32 @@ def repondre(question, habilitations):
       (bloc_extraits), puis « Question : » et la question.
 
     Renvoie un couple : (l'objet Reponse, la liste des Document trouvés)."""
-    # À compléter
-    raise NotImplementedError("repondre")
+    documents = retriever(habilitations).invoke(question)
+    structure = modele().with_structured_output(Reponse)
+    reponse = structure.invoke([
+        ("system", PROMPT),
+        ("human", f"{bloc_extraits(documents)}\n\nQuestion : {question}"),
+    ])
+    return reponse, documents
 
 
 # ---------------------------------------------------------------------------
 # Bloc 3 · À compléter : un agent à deux outils, avec un budget d'appels
 # ---------------------------------------------------------------------------
 
+
 @tool
 def consulter_gmao(rame: int) -> str:
     """Donne les ordres de travail de la GMAO pour une rame : type, statut, motif, rapport."""
-    donnees = json.loads((o.CORPUS / "gmao_ordres_de_travail.json").read_text(encoding="utf-8"))
+    donnees = json.loads(
+        (o.CORPUS / "gmao_ordres_de_travail.json").read_text(encoding="utf-8")
+    )
     ordres = [ot for ot in donnees["ordres_de_travail"] if ot["rame"] == rame]
-    return json.dumps(ordres, ensure_ascii=False) if ordres else f"Aucun ordre de travail pour la rame {rame}."
+    return (
+        json.dumps(ordres, ensure_ascii=False)
+        if ordres
+        else f"Aucun ordre de travail pour la rame {rame}."
+    )
 
 
 def construire_agent(habilitations):
@@ -143,13 +179,26 @@ def construire_agent(habilitations):
 
     Les habilitations ne sont pas un argument de l'outil : le modèle ne choisit pas ce
     qu'il a le droit de lire (slide S16). Renvoie l'agent."""
-    # À compléter
-    raise NotImplementedError("construire_agent")
+
+    @tool
+    def chercher_documents(requete: str) -> str:
+        """Cherche dans la documentation de maintenance : procédures, notes de sécurité,
+        retours d'expérience, rapports d'intervention. Renvoie les extraits trouvés,
+        chacun avec sa référence."""
+        return bloc_extraits(retriever(habilitations).invoke(requete))
+
+    return create_agent(
+        model=modele(),
+        tools=[chercher_documents, consulter_gmao],
+        system_prompt=PROMPT_AGENT,
+        middleware=[ModelCallLimitMiddleware(run_limit=BUDGET_APPELS)],
+    )
 
 
 # ---------------------------------------------------------------------------
 # Fourni : les commandes
 # ---------------------------------------------------------------------------
+
 
 def entete(args):
     print(f"Profil {args.profil} : {', '.join(o.PROFILS[args.profil])}\n")
@@ -157,17 +206,27 @@ def entete(args):
 
 def cmd_chercher(args):
     entete(args)
-    for rang, d in enumerate(retriever(o.PROFILS[args.profil]).invoke(args.question), start=1):
+    for rang, d in enumerate(
+        retriever(o.PROFILS[args.profil]).invoke(args.question), start=1
+    ):
         debut = " ".join(d.page_content.split())[:70]
-        print(f"  {rang}. {o.reference(d.metadata):32} {d.metadata['statut']:11} {debut}")
+        print(
+            f"  {rang}. {o.reference(d.metadata):32} {d.metadata['statut']:11} {debut}"
+        )
 
 
 def cmd_repondre(args):
     entete(args)
     reponse, documents = repondre(args.question, o.PROFILS[args.profil])
-    print("Extraits donnés au modèle : " + ", ".join(o.reference(d.metadata) for d in documents))
+    print(
+        "Extraits donnés au modèle : "
+        + ", ".join(o.reference(d.metadata) for d in documents)
+    )
     print(f"\nObjet {type(reponse).__name__} renvoyé par le modèle :")
-    print("  reponse        : " + reponse.reponse.strip().replace("\n", "\n                   "))
+    print(
+        "  reponse        : "
+        + reponse.reponse.strip().replace("\n", "\n                   ")
+    )
     print(f"  citations      : {reponse.citations}")
     print(f"  preuve_trouvee : {reponse.preuve_trouvee}")
     connues = {o.reference(d.metadata) for d in documents}
@@ -190,8 +249,12 @@ def cmd_agent(args):
             print(f"  outil   ← {message.name} : {len(message.text)} caractères")
     fin = resultat["messages"][-1].text.strip()
     if fin.startswith("Model call limits exceeded"):
-        appels_modele -= 1  # ce dernier message est écrit par le middleware, pas par le modèle
-        print(f"\nBudget atteint, l'agent s'arrête sans réponse. Dernier message : « {fin} »\n")
+        appels_modele -= (
+            1  # ce dernier message est écrit par le middleware, pas par le modèle
+        )
+        print(
+            f"\nBudget atteint, l'agent s'arrête sans réponse. Dernier message : « {fin} »\n"
+        )
     else:
         print(f"\n{fin}\n")
     print(f"[{appels_modele} appels au modèle, budget {BUDGET_APPELS}]")
@@ -206,7 +269,9 @@ def main():
         p.add_argument("--profil", choices=sorted(o.PROFILS), default="technicien")
     args = parseur.parse_args()
     try:
-        {"chercher": cmd_chercher, "repondre": cmd_repondre, "agent": cmd_agent}[args.commande](args)
+        {"chercher": cmd_chercher, "repondre": cmd_repondre, "agent": cmd_agent}[
+            args.commande
+        ](args)
     except NotImplementedError as e:
         o.arreter(f"la fonction {e} est à compléter.")
 
