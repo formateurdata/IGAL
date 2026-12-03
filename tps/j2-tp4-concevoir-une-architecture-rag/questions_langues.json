@@ -1,0 +1,35 @@
+{
+  "description": "Six questions de techniciens, en français, sur la documentation du constructeur (extraits fictifs, en anglais et en allemand). Pour chacune, l'identifiant de l'extrait qui y répond.",
+  "questions": [
+    {
+      "id": "L1",
+      "question": "Quelle est l'épaisseur minimale d'un disque de frein ?",
+      "extrait_attendu": "CONST-MM-07-v12-3.2"
+    },
+    {
+      "id": "L2",
+      "question": "Quel entrefer faut-il régler en remplaçant un capteur CV-2210 ?",
+      "extrait_attendu": "CONST-MM-07-v12-5.1"
+    },
+    {
+      "id": "L3",
+      "question": "Quand faut-il changer les bandes de carbone du pantographe ?",
+      "extrait_attendu": "CONST-MM-07-v12-8.4"
+    },
+    {
+      "id": "L4",
+      "question": "En dessous de quelle épaisseur faut-il remplacer les garnitures de frein ?",
+      "extrait_attendu": "CONST-WH-07-v12-4.3"
+    },
+    {
+      "id": "L5",
+      "question": "Quelle quantité de graisse faut-il injecter dans une boîte d'essieu ?",
+      "extrait_attendu": "CONST-WH-07-v12-6.2"
+    },
+    {
+      "id": "L6",
+      "question": "Combien de temps doit durer la fermeture d'une porte voyageurs ?",
+      "extrait_attendu": "CONST-WH-07-v12-7.1"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+# Services locaux des démos, sur le poste du formateur.
+# Jour 2 : Postgres avec l'extension pgvector (démo 2, à grande échelle).
+# Jour 3 : le même Postgres accueille la GMAO (schéma gmao) ; Neo4j, Keycloak et Jaeger
+# s'ajoutent avec le profil j3. Le second Neo4j (neo4j-llm, démo 1 du jour 3) ne démarre
+# que sur demande, le temps de la démo.
+#
+#   docker compose up -d                  jour 2 : Postgres seul
+#   docker compose --profile j3 up -d     jour 3 : Postgres, Neo4j, Keycloak, Jaeger
+#   docker compose up -d neo4j-llm        allumer le second Neo4j (démo 1 du jour 3)
+#   docker compose stop neo4j-llm         l'éteindre après la démo (son graphe reste dans le volume)
+#   docker compose ps                     vérifier
+#   docker compose stop postgres          la GMAO en panne (démo 2 du jour 3)
+#   docker compose --profile j3 --profile graphe-llm down      tout arrêter (les données restent)
+#   docker compose --profile j3 --profile graphe-llm down -v   tout arrêter et effacer les données
+#
+# Identifiants de démonstration, valables seulement sur ce poste.
+
+name: igal
+
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.7-pg18
+    environment:
+      POSTGRES_USER: igal
+      POSTGRES_PASSWORD: igal
+      POSTGRES_DB: igal
+    ports:
+      - "5432:5432"
+    # la construction parallèle d'un index HNSW utilise la mémoire partagée
+    shm_size: 4gb
+    command:
+      - postgres
+      - -c
+      - shared_buffers=2GB
+      - -c
+      - maintenance_work_mem=3GB
+    volumes:
+      - postgres:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U igal -d igal"]
+      interval: 5s
+      retries: 12
+
+  # Jour 3 · le graphe du SI (démo 2) : Browser sur http://localhost:7474
+  neo4j:
+    image: neo4j:2026.10.2-community
+    profiles: ["j3"]
+    environment:
+      NEO4J_AUTH: neo4j/igal-demo
+      NEO4J_server_memory_heap_max__size: 1G
+      NEO4J_server_memory_pagecache_size: 512M
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    volumes:
+      - neo4j:/data
+
+  # Jour 3 · le graphe extrait par un LLM (démo 1), une base à part, allumée sur demande :
+  # docker compose up -d neo4j-llm ; Browser sur http://localhost:7475, bolt://localhost:7688
+  neo4j-llm:
+    image: neo4j:2026.10.2-community
+    profiles: ["graphe-llm"]
+    environment:
+      NEO4J_AUTH: neo4j/igal-demo
+      NEO4J_server_memory_heap_max__size: 1G
+      NEO4J_server_memory_pagecache_size: 256M
+      NEO4J_server_bolt_advertised__address: localhost:7688
+    ports:
+      - "7475:7474"
+      - "7688:7687"
+    volumes:
+      - neo4j-llm:/data
+
+  # Jour 3 · le fournisseur d'identité (démo 2) : console sur http://localhost:8080
+  # Le domaine « atelier » est importé au démarrage depuis j3/keycloak/.
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.8.2
+    profiles: ["j3"]
+    command: ["start-dev", "--import-realm"]
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: igal-demo
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./j3/keycloak:/opt/keycloak/data/import:ro
+
+  # Jour 3 · les traces OpenTelemetry (démo 2) : interface sur http://localhost:16686,
+  # réception OTLP en HTTP sur le port 4318
+  jaeger:
+    image: jaegertracing/jaeger:2.23.0
+    profiles: ["j3"]
+    ports:
+      - "16686:16686"
+      - "4318:4318"
+
+volumes:
+  postgres:
+  neo4j:
+  neo4j-llm:

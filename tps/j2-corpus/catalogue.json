@@ -1,0 +1,205 @@
+{
+  "description": "Catalogue fictif de la gestion documentaire de l'exploitant ferroviaire, créé pour la formation Architecte IA générative",
+  "documents": [
+    {
+      "fichier": "PR-MAINT-0412_v3_disques-de-frein.md",
+      "reference": "PR-MAINT-0412",
+      "titre": "Contrôle des disques de frein des rames régionales",
+      "type": "procédure",
+      "version": 3,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2026-03-02"
+    },
+    {
+      "fichier": "PR-MAINT-0412_v2_disques-de-frein.md",
+      "reference": "PR-MAINT-0412",
+      "titre": "Contrôle des disques de frein des rames régionales",
+      "type": "procédure",
+      "version": 2,
+      "statut": "retirée",
+      "droits": "maintenance",
+      "date": "2024-09-15"
+    },
+    {
+      "fichier": "PR-MAINT-0415_v2_garnitures-de-frein.md",
+      "reference": "PR-MAINT-0415",
+      "titre": "Contrôle et remplacement des garnitures de frein",
+      "type": "procédure",
+      "version": 2,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2025-01-10"
+    },
+    {
+      "fichier": "PR-MAINT-0388_v1_inspection-des-bogies.md",
+      "reference": "PR-MAINT-0388",
+      "titre": "Inspection des bogies",
+      "type": "procédure",
+      "version": 1,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2023-06-12"
+    },
+    {
+      "fichier": "PR-MAINT-0421_v1_capteur-de-vitesse.md",
+      "reference": "PR-MAINT-0421",
+      "titre": "Remplacement du capteur de vitesse CV-2210",
+      "type": "procédure",
+      "version": 1,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2023-09-20"
+    },
+    {
+      "fichier": "PR-MAINT-0422_v1_capteur-de-temperature.md",
+      "reference": "PR-MAINT-0422",
+      "titre": "Remplacement du capteur de température CT-3300",
+      "type": "procédure",
+      "version": 1,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2023-09-20"
+    },
+    {
+      "fichier": "PR-MAINT-0423_v1_capteur-de-pression.md",
+      "reference": "PR-MAINT-0423",
+      "titre": "Remplacement du capteur de pression CP-1450",
+      "type": "procédure",
+      "version": 1,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2023-10-05"
+    },
+    {
+      "fichier": "PR-MAINT-0430_v2_graissage-des-boites-essieu.md",
+      "reference": "PR-MAINT-0430",
+      "titre": "Graissage des boîtes d'essieu",
+      "type": "procédure",
+      "version": 2,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2025-02-03"
+    },
+    {
+      "fichier": "PR-MAINT-0440_v1_pantographe.md",
+      "reference": "PR-MAINT-0440",
+      "titre": "Contrôle du pantographe et des bandes de frottement",
+      "type": "procédure",
+      "version": 1,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2024-03-18"
+    },
+    {
+      "fichier": "PR-MAINT-0450_v1_portes-voyageurs.md",
+      "reference": "PR-MAINT-0450",
+      "titre": "Contrôle des portes d'accès voyageurs",
+      "type": "procédure",
+      "version": 1,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2024-03-18"
+    },
+    {
+      "fichier": "PR-MAINT-0460_v1_essai-de-freinage.md",
+      "reference": "PR-MAINT-0460",
+      "titre": "Essai de freinage statique",
+      "type": "procédure",
+      "version": 1,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2023-10-05"
+    },
+    {
+      "fichier": "PR-MAINT-0470_v1_climatisation.md",
+      "reference": "PR-MAINT-0470",
+      "titre": "Entretien de la climatisation de la salle voyageurs",
+      "type": "procédure",
+      "version": 1,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2024-05-02"
+    },
+    {
+      "fichier": "NS-2026-14_capteurs-de-vitesse.md",
+      "reference": "NS-2026-14",
+      "titre": "Capteurs de vitesse CV-2210",
+      "type": "note de sécurité",
+      "version": 1,
+      "statut": "en vigueur",
+      "droits": "sécurité",
+      "date": "2026-11-06"
+    },
+    {
+      "fichier": "NS-2025-31_freinages-urgence-repetes.md",
+      "reference": "NS-2025-31",
+      "titre": "Freinages d'urgence répétés",
+      "type": "note de sécurité",
+      "version": 1,
+      "statut": "en vigueur",
+      "droits": "sécurité",
+      "date": "2025-10-03"
+    },
+    {
+      "fichier": "REX-2025-07_fissures-apres-freinages-urgence.md",
+      "reference": "REX-2025-07",
+      "titre": "Fissures de disques après des freinages d'urgence répétés",
+      "type": "retour d'expérience",
+      "version": 1,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2025-09-12"
+    },
+    {
+      "fichier": "REX-2026-02_jeu-des-capteurs-de-vitesse.md",
+      "reference": "REX-2026-02",
+      "titre": "Jeu des capteurs de vitesse CV-2210",
+      "type": "retour d'expérience",
+      "version": 1,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2026-10-28"
+    },
+    {
+      "fichier": "RI-2026-0871_rapport.md",
+      "reference": "RI-2026-0871",
+      "titre": "Rapport d'intervention RI-2026-0871",
+      "type": "rapport d'intervention",
+      "version": 1,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2026-11-14"
+    },
+    {
+      "fichier": "RI-2026-0874_rapport.md",
+      "reference": "RI-2026-0874",
+      "titre": "Rapport d'intervention RI-2026-0874",
+      "type": "rapport d'intervention",
+      "version": 1,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2026-11-18"
+    },
+    {
+      "fichier": "FICHE-FLOTTE_rames-regionales.md",
+      "reference": "FICHE-FLOTTE",
+      "titre": "Caractéristiques des rames régionales",
+      "type": "fiche technique",
+      "version": 3,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2026-02-01"
+    },
+    {
+      "fichier": "GUIDE-ATELIER_organisation-des-visites.md",
+      "reference": "GUIDE-ATELIER",
+      "titre": "Organisation des visites de maintenance",
+      "type": "guide d'atelier",
+      "version": 2,
+      "statut": "en vigueur",
+      "droits": "maintenance",
+      "date": "2026-01-15"
+    }
+  ]
+}

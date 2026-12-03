@@ -1,0 +1,35 @@
+{
+  "enregistre_le": "2026-11-29 13:33",
+  "backend": null,
+  "modele": null,
+  "resultat": {
+    "questions": 100,
+    "plan": "Index Scan using extraits_hnsw on extraits",
+    "lignes": [
+      {
+        "ef_search": 10,
+        "rappel": 0.814,
+        "mediane_ms": 1.0,
+        "p95_ms": 1.53
+      },
+      {
+        "ef_search": 40,
+        "rappel": 0.955,
+        "mediane_ms": 1.65,
+        "p95_ms": 2.06
+      },
+      {
+        "ef_search": 100,
+        "rappel": 0.982,
+        "mediane_ms": 2.58,
+        "p95_ms": 3.21
+      },
+      {
+        "ef_search": 200,
+        "rappel": 0.99,
+        "mediane_ms": 4.31,
+        "p95_ms": 5.66
+      }
+    ]
+  }
+}

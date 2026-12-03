@@ -1,0 +1,24 @@
+{
+  "enregistre_le": "2026-11-29 13:32",
+  "backend": null,
+  "modele": null,
+  "resultat": {
+    "extraits": 200000,
+    "dimensions": 1536,
+    "vecteurs_bruts": 1228800000,
+    "table": 1675091968,
+    "index": 1638408192,
+    "construction": {
+      "secondes": 89.8,
+      "reglages": {
+        "maintenance_work_mem": "3GB",
+        "max_parallel_maintenance_workers": 4
+      }
+    },
+    "prepare_le": "2026-11-29 13:30",
+    "versions": [
+      "18.7 (Debian 18.7-1.pgdg12+2)",
+      "0.8.7"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "enregistre_le": "2026-11-29 13:32",
+  "backend": null,
+  "modele": null,
+  "resultat": {
+    "questions": 100,
+    "filtre": "note de sécurité",
+    "part": 0.0196,
+    "essais": [
+      {
+        "iterative_scan": "off",
+        "plan": "Index Scan using extraits_hnsw on extraits",
+        "moyenne": 0.7,
+        "min": 0,
+        "max": 5,
+        "sans_resultat": 54,
+        "rappel": 0.074,
+        "mediane_ms": 1.92
+      },
+      {
+        "iterative_scan": "strict_order",
+        "plan": "Index Scan using extraits_hnsw on extraits",
+        "moyenne": 10,
+        "min": 10,
+        "max": 10,
+        "sans_resultat": 0,
+        "rappel": 0.896,
+        "mediane_ms": 13.18
+      },
+      {
+        "iterative_scan": "planificateur",
+        "plan": "Parallel Seq Scan on extraits",
+        "moyenne": 10,
+        "min": 10,
+        "max": 10,
+        "sans_resultat": 0,
+        "rappel": 1.0,
+        "mediane_ms": 18.55
+      }
+    ]
+  }
+}

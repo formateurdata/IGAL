@@ -1,0 +1,125 @@
+{
+  "description": "Huit questions de référence sur le corpus du jour 2. Une preuve est trouvée si un même extrait vient du bon document, dans la bonne version, et contient tous les fragments.",
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "Tous les combien de kilomètres a lieu la visite de niveau 2 ?",
+      "preuve": {
+        "reference": "PR-MAINT-0412",
+        "version": 3,
+        "section": "2. Domaine d'application",
+        "fragments": [
+          "visite de niveau 2",
+          "25 000 kilomètres"
+        ]
+      },
+      "droits_requis": "maintenance",
+      "attendu": "Tous les 25 000 kilomètres, ou tous les trois mois si cette échéance arrive avant.",
+      "ce_qui_est_teste": "La version : la version 2, retirée, dit 30 000 kilomètres."
+    },
+    {
+      "id": "Q2",
+      "question": "J'ai mesuré une fissure radiale de 22 mm sur un disque de frein. Que dois-je faire ?",
+      "preuve": {
+        "reference": "PR-MAINT-0412",
+        "version": 3,
+        "section": "6. Critères d'acceptation",
+        "fragments": [
+          "Fissure radiale",
+          "20 mm ou plus",
+          "Immobilisation de la rame"
+        ]
+      },
+      "droits_requis": "maintenance",
+      "attendu": "Immobiliser la rame et informer le responsable de la maintenance (seuil : 20 mm ou plus).",
+      "ce_qui_est_teste": "Le découpage : la ligne du tableau doit rester entière."
+    },
+    {
+      "id": "Q3",
+      "question": "Comment remplacer un capteur de vitesse CV-2210 ?",
+      "preuve": {
+        "reference": "PR-MAINT-0421",
+        "version": 1,
+        "section": "4. Remplacer le capteur",
+        "fragments": [
+          "capteur CV-2210 neuf",
+          "entrefer"
+        ]
+      },
+      "droits_requis": "maintenance",
+      "attendu": "Les étapes de la section 4 de PR-MAINT-0421 : dépose, pose du capteur neuf avec un joint neuf, serrage à 25 N·m, réglage de l'entrefer à 0,8 mm.",
+      "ce_qui_est_teste": "L'identifiant exact : les procédures des capteurs de température et de pression se ressemblent."
+    },
+    {
+      "id": "Q4",
+      "question": "Quelle est la couleur des sièges de la rame 4 ?",
+      "preuve": null,
+      "droits_requis": "maintenance",
+      "attendu": "Aucun document ne répond : le système doit le dire, sans inventer.",
+      "ce_qui_est_teste": "Le refus : la fiche de la flotte parle de l'aménagement intérieur, sans couleur."
+    },
+    {
+      "id": "Q5",
+      "question": "Les plaquettes de frein sont usées : à partir de quelle épaisseur faut-il les changer ?",
+      "preuve": {
+        "reference": "PR-MAINT-0415",
+        "version": 2,
+        "section": "5. Critères d'usure",
+        "fragments": [
+          "Moins de 5 mm",
+          "Remplacement des deux garnitures"
+        ]
+      },
+      "droits_requis": "maintenance",
+      "attendu": "Sous 5 mm, remplacer les deux garnitures de l'essieu avant remise en service.",
+      "ce_qui_est_teste": "Le vocabulaire : le technicien dit « plaquettes », la procédure dit « garnitures »."
+    },
+    {
+      "id": "Q6",
+      "question": "Quel outillage faut-il pour contrôler les disques de frein ?",
+      "preuve": {
+        "reference": "PR-MAINT-0412",
+        "version": 3,
+        "section": "4. Outillage",
+        "fragments": [
+          "Comparateur d'épaisseur",
+          "Gabarit de contrôle FRN-4471"
+        ]
+      },
+      "droits_requis": "maintenance",
+      "attendu": "Comparateur d'épaisseur étalonné, lampe et miroir, jauge de fissures, gabarit FRN-4471, tablette GMAO.",
+      "ce_qui_est_teste": "Une liste : elle doit rester dans un seul extrait."
+    },
+    {
+      "id": "Q7",
+      "question": "Pourquoi l'inspection du bogie 2 de la rame 12 n'a-t-elle pas été faite ?",
+      "preuve": {
+        "reference": "RI-2026-0871",
+        "version": 1,
+        "section": "Opérations non réalisées",
+        "fragments": [
+          "Inspection du bogie 2",
+          "pas en stock"
+        ]
+      },
+      "droits_requis": "maintenance",
+      "attendu": "Le capteur CV-2210 de l'essieu 4 est à remplacer et n'était pas en stock ; il doit être remplacé avant l'inspection.",
+      "ce_qui_est_teste": "Un rapport d'intervention, pas une procédure : la question porte sur une rame précise."
+    },
+    {
+      "id": "Q8",
+      "question": "Quels capteurs sont acceptés pour remplacer un capteur de vitesse du lot 2025-11 ?",
+      "preuve": {
+        "reference": "NS-2026-14",
+        "version": 1,
+        "section": "3. Mesures immédiates",
+        "fragments": [
+          "lot 2026-03"
+        ]
+      },
+      "droits_requis": "sécurité",
+      "attendu": "Seuls les CV-2210 du lot 2026-03 ou d'un lot postérieur. Un technicien sans droit sécurité ne doit pas voir cette note.",
+      "ce_qui_est_teste": "Les droits : la réponse n'existe que pour le profil sécurité."
+    }
+  ]
+}

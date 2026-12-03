@@ -1,0 +1,11 @@
+{
+  "enregistre_le": "2026-11-29 13:32",
+  "backend": null,
+  "modele": null,
+  "resultat": {
+    "questions": 20,
+    "plan": "Parallel Seq Scan on extraits",
+    "mediane_ms": 378.4,
+    "p95_ms": 406.4
+  }
+}

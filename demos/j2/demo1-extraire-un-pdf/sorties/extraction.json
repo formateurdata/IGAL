@@ -1,0 +1,30 @@
+{
+  "pypdf": {
+    "duree": 0.03,
+    "caracteres_par_page": [
+      1672,
+      1673,
+      257
+    ],
+    "enregistre_le": "2026-11-29 13:24"
+  },
+  "versions": {
+    "pypdf": "7.2.0",
+    "docling": "2.154.0"
+  },
+  "docling": {
+    "duree": 11.5,
+    "enregistre_le": "2026-11-29 13:24"
+  },
+  "scan-pypdf": {
+    "duree": 0.01,
+    "caracteres_par_page": [
+      0
+    ],
+    "enregistre_le": "2026-11-29 15:04"
+  },
+  "scan-docling": {
+    "duree": 21.9,
+    "enregistre_le": "2026-11-29 15:04"
+  }
+}
