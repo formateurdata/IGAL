@@ -37,22 +37,32 @@ def compter_tokens(texte):
 # À compléter
 # ---------------------------------------------------------------------------
 
+
 def decouper_taille_fixe(texte, taille=TAILLE):
     """Découpe le texte en morceaux de `taille` tokens : les tokens 0 à 399, puis 400 à
     799, etc. Le dernier morceau peut être plus court. Renvoie la liste des textes.
 
     ENCODAGE.encode(texte) donne la liste des tokens ; ENCODAGE.decode(tokens) refait
     le texte."""
-    # À compléter
-    raise NotImplementedError("decouper_taille_fixe")
+    tokens = ENCODAGE.encode(texte)
+    return [
+        ENCODAGE.decode(tokens[debut : debut + taille])
+        for debut in range(0, len(tokens), taille)
+    ]
 
 
 def decouper_chevauchement(texte, taille=TAILLE, recouvrement=RECOUVREMENT):
     """Comme decouper_taille_fixe, mais chaque morceau reprend les `recouvrement`
     derniers tokens du précédent : les tokens 0 à 399, puis 340 à 739, etc.
     Arrêtez-vous au morceau qui atteint la fin du texte. Renvoie la liste des textes."""
-    # À compléter
-    raise NotImplementedError("decouper_chevauchement")
+    tokens = ENCODAGE.encode(texte)
+    pas = taille - recouvrement
+    morceaux = []
+    for debut in range(0, len(tokens), pas):
+        morceaux.append(ENCODAGE.decode(tokens[debut : debut + taille]))
+        if debut + taille >= len(tokens):
+            break
+    return morceaux
 
 
 def decouper_sections(texte):
@@ -63,8 +73,18 @@ def decouper_sections(texte):
 
     Renvoie une liste de couples (titre de la section, texte de la section), par exemple
     ("6. Critères d'acceptation", "## 6. Critères d'acceptation\\n\\n| Constat | ...")."""
-    # À compléter
-    raise NotImplementedError("decouper_sections")
+    sections = []
+    titre, lignes = "En-tête", []
+    for ligne in texte.splitlines():
+        if ligne.startswith("## "):
+            if "\n".join(lignes).strip():
+                sections.append((titre, "\n".join(lignes).strip()))
+            titre, lignes = ligne[3:].strip(), [ligne]
+        else:
+            lignes.append(ligne)
+    if "\n".join(lignes).strip():
+        sections.append((titre, "\n".join(lignes).strip()))
+    return sections
 
 
 def decrire(document, numero, section, texte):
@@ -78,8 +98,17 @@ def decrire(document, numero, section, texte):
     Renvoie un dictionnaire avec les clés id, source, reference, titre, section, version,
     statut, droits et texte. L'identifiant s'écrit {reference}-v{version}-s{numero},
     par exemple PR-MAINT-0412-v3-s6. La source est le nom du fichier."""
-    # À compléter
-    raise NotImplementedError("decrire")
+    return {
+        "id": f"{document['reference']}-v{document['version']}-s{numero}",
+        "source": document["fichier"],
+        "reference": document["reference"],
+        "titre": document["titre"],
+        "section": section,
+        "version": document["version"],
+        "statut": document["statut"],
+        "droits": document["droits"],
+        "texte": texte,
+    }
 
 
 # ---------------------------------------------------------------------------
@@ -98,11 +127,15 @@ def decouper(texte, mode, taille=TAILLE, recouvrement=RECOUVREMENT):
     return [(None, m) for m in decouper_chevauchement(texte, taille, recouvrement)]
 
 
-def morceaux_pour_mesure(document, texte, mode, taille=TAILLE, recouvrement=RECOUVREMENT):
+def morceaux_pour_mesure(
+    document, texte, mode, taille=TAILLE, recouvrement=RECOUVREMENT
+):
     """Les extraits avec le strict nécessaire pour la mesure : la référence, la version
     et le texte. Les métadonnées complètes sont le travail de decrire()."""
-    return [{"reference": document["reference"], "version": document["version"], "texte": t}
-            for _, t in decouper(texte, mode, taille, recouvrement)]
+    return [
+        {"reference": document["reference"], "version": document["version"], "texte": t}
+        for _, t in decouper(texte, mode, taille, recouvrement)
+    ]
 
 
 def etat_preuve(morceaux, texte_entier, document, preuve):
@@ -110,7 +143,11 @@ def etat_preuve(morceaux, texte_entier, document, preuve):
     les contient tous, mais jamais dans un même extrait ; « absente » sinon."""
     if any(o.contient_preuve(m, preuve) for m in morceaux):
         return "entière"
-    tout = {"reference": document["reference"], "version": document["version"], "texte": texte_entier}
+    tout = {
+        "reference": document["reference"],
+        "version": document["version"],
+        "texte": texte_entier,
+    }
     return "coupée" if o.contient_preuve(tout, preuve) else "absente"
 
 
@@ -121,13 +158,17 @@ def a_completer(fonction):
 def afficher_decoupages_et_preuves(documents, textes, questions):
     """Parties 1 et 2 du résultat : les trois découpages comparés, puis l'état de chaque
     preuve. Les deux parties s'appuient sur le même calcul."""
-    print(f"1. Les trois découpages, sur les {len(documents)} documents du corpus "
-          f"(taille fixe : {TAILLE} tokens ; chevauchement : {TAILLE} dont {RECOUVREMENT})\n")
+    print(
+        f"1. Les trois découpages, sur les {len(documents)} documents du corpus "
+        f"(taille fixe : {TAILLE} tokens ; chevauchement : {TAILLE} dont {RECOUVREMENT})\n"
+    )
     resultats = {}
     for mode in MODES:
         try:
-            morceaux = {d["fichier"]: morceaux_pour_mesure(d, textes[d["fichier"]], mode)
-                        for d in documents}
+            morceaux = {
+                d["fichier"]: morceaux_pour_mesure(d, textes[d["fichier"]], mode)
+                for d in documents
+            }
         except NotImplementedError:
             morceaux = None
         resultats[mode] = morceaux
@@ -137,8 +178,10 @@ def afficher_decoupages_et_preuves(documents, textes, questions):
             print(f"  {mode:16}[à compléter]")
             continue
         tailles = [compter_tokens(m["texte"]) for ms in morceaux.values() for m in ms]
-        print(f"  {mode:16}{len(tailles):>9}{sum(tailles):>9}{min(tailles):>7}"
-              f"{statistics.median(tailles):>9.0f}{max(tailles):>7}")
+        print(
+            f"  {mode:16}{len(tailles):>9}{sum(tailles):>9}{min(tailles):>7}"
+            f"{statistics.median(tailles):>9.0f}{max(tailles):>7}"
+        )
     tous = sum(compter_tokens(t) for t in textes.values())
     print(f"  {'(corpus entier)':16}{'':>9}{tous:>9}\n")
 
@@ -151,19 +194,29 @@ def afficher_decoupages_et_preuves(documents, textes, questions):
             print(f"  {q['id']:5}{'pas de preuve attendue':>48}")
             continue
         p = q["preuve"]
-        doc = next(d for d in documents if d["reference"] == p["reference"] and d["version"] == p["version"])
+        doc = next(
+            d
+            for d in documents
+            if d["reference"] == p["reference"] and d["version"] == p["version"]
+        )
         cases = []
         for mode in MODES:
             if resultats[mode] is None:
                 cases.append("-")
                 continue
-            etat = etat_preuve(resultats[mode][doc["fichier"]], textes[doc["fichier"]], doc, p)
+            etat = etat_preuve(
+                resultats[mode][doc["fichier"]], textes[doc["fichier"]], doc, p
+            )
             entieres[mode] += etat == "entière"
             cases.append(etat)
         print(f"  {q['id']:5}" + "".join(f"{c:>16}" for c in cases))
-    print(f"  {'total':5}" + "".join(
-        f"{(str(entieres[m]) + ' / ' + str(len(avec_preuve))) if resultats[m] is not None else '-':>16}"
-        for m in MODES))
+    print(
+        f"  {'total':5}"
+        + "".join(
+            f"{(str(entieres[m]) + ' / ' + str(len(avec_preuve))) if resultats[m] is not None else '-':>16}"
+            for m in MODES
+        )
+    )
     print()
 
 
@@ -176,22 +229,37 @@ def afficher_autres_tailles(documents, textes, questions):
         recouvrement = round(taille * 0.15)
         for mode in ("taille fixe", "chevauchement"):
             try:
-                morceaux = {d["fichier"]: morceaux_pour_mesure(d, textes[d["fichier"]], mode,
-                                                                taille, recouvrement)
-                            for d in documents}
+                morceaux = {
+                    d["fichier"]: morceaux_pour_mesure(
+                        d, textes[d["fichier"]], mode, taille, recouvrement
+                    )
+                    for d in documents
+                }
             except NotImplementedError:
                 print(f"  {taille:>8}  {mode:15}[à compléter]")
                 continue
             coupees = []
             for q in avec_preuve:
                 p = q["preuve"]
-                doc = next(d for d in documents
-                           if d["reference"] == p["reference"] and d["version"] == p["version"])
-                if etat_preuve(morceaux[doc["fichier"]], textes[doc["fichier"]], doc, p) != "entière":
+                doc = next(
+                    d
+                    for d in documents
+                    if d["reference"] == p["reference"] and d["version"] == p["version"]
+                )
+                if (
+                    etat_preuve(
+                        morceaux[doc["fichier"]], textes[doc["fichier"]], doc, p
+                    )
+                    != "entière"
+                ):
                     coupees.append(q["id"])
             n = sum(len(ms) for ms in morceaux.values())
-            tokens = sum(compter_tokens(m["texte"]) for ms in morceaux.values() for m in ms)
-            print(f"  {taille:>8}  {mode:15}{n:>9}{tokens:>8}   {' '.join(coupees) or 'aucune'}")
+            tokens = sum(
+                compter_tokens(m["texte"]) for ms in morceaux.values() for m in ms
+            )
+            print(
+                f"  {taille:>8}  {mode:15}{n:>9}{tokens:>8}   {' '.join(coupees) or 'aucune'}"
+            )
     print()
 
 
@@ -205,10 +273,19 @@ def afficher_textes_du_pdf(documents, questions):
         ("NS-2026-14", "Docling", "NS-2026-14_docling.md"),
     ]
     for ref, outil, fichier in sources:
-        doc = next(d for d in documents if d["reference"] == ref and d["statut"] == "en vigueur")
+        doc = next(
+            d
+            for d in documents
+            if d["reference"] == ref and d["statut"] == "en vigueur"
+        )
         texte = (TP / "pdf" / fichier).read_text(encoding="utf-8")
-        qs = [q for q in questions if q["preuve"] and q["preuve"]["reference"] == ref
-              and q["preuve"]["version"] == doc["version"]]
+        qs = [
+            q
+            for q in questions
+            if q["preuve"]
+            and q["preuve"]["reference"] == ref
+            and q["preuve"]["version"] == doc["version"]
+        ]
         print(f"  {ref} lue par {outil} ({compter_tokens(texte)} tokens)")
         for mode in MODES:
             try:
@@ -217,8 +294,13 @@ def afficher_textes_du_pdf(documents, questions):
                 print(f"    {mode:15}[à compléter]")
                 continue
             tailles = [compter_tokens(m["texte"]) for m in morceaux] or [0]
-            etats = ", ".join(f"{q['id']} {etat_preuve(morceaux, texte, doc, q['preuve'])}" for q in qs)
-            print(f"    {mode:15}{len(morceaux):>3} extrait{'s' if len(morceaux) > 1 else ' '}, max {max(tailles):>4} tokens   {etats}")
+            etats = ", ".join(
+                f"{q['id']} {etat_preuve(morceaux, texte, doc, q['preuve'])}"
+                for q in qs
+            )
+            print(
+                f"    {mode:15}{len(morceaux):>3} extrait{'s' if len(morceaux) > 1 else ' '}, max {max(tailles):>4} tokens   {etats}"
+            )
         print()
 
 
@@ -227,13 +309,28 @@ def verifier_et_ecrire_extraits(documents, textes):
     et écrit extraits.jsonl."""
     print("5. Les extraits décrits, découpés par sections\n")
     try:
-        extraits = [e for d in documents
-                    for e in (decrire(d, n, s, t)
-                              for n, (s, t) in enumerate(decouper_sections(textes[d["fichier"]])))]
+        extraits = [
+            e
+            for d in documents
+            for e in (
+                decrire(d, n, s, t)
+                for n, (s, t) in enumerate(decouper_sections(textes[d["fichier"]]))
+            )
+        ]
     except NotImplementedError as e:
         a_completer(str(e) or "decouper_sections, decrire")
         return
-    attendues = {"id", "source", "reference", "titre", "section", "version", "statut", "droits", "texte"}
+    attendues = {
+        "id",
+        "source",
+        "reference",
+        "titre",
+        "section",
+        "version",
+        "statut",
+        "droits",
+        "texte",
+    }
     problemes = []
     manquantes = attendues - set(extraits[0])
     if manquantes:
@@ -259,19 +356,29 @@ def verifier_et_ecrire_extraits(documents, textes):
             f.write(json.dumps(e, ensure_ascii=False) + "\n")
     compte = {}
     for e in extraits:
-        compte[(e["statut"], e["droits"])] = compte.get((e["statut"], e["droits"]), 0) + 1
+        compte[(e["statut"], e["droits"])] = (
+            compte.get((e["statut"], e["droits"]), 0) + 1
+        )
     print(f"  {len(extraits)} extraits écrits dans {o.EXTRAITS.name}")
     for (statut, droits), n in sorted(compte.items()):
         print(f"    {n:>4} extraits {statut}, droits {droits}")
     print("\n  Un exemple :")
-    print("  " + json.dumps({k: v for k, v in par_id["PR-MAINT-0412-v3-s6"].items() if k != "texte"},
-                            ensure_ascii=False))
+    print(
+        "  "
+        + json.dumps(
+            {k: v for k, v in par_id["PR-MAINT-0412-v3-s6"].items() if k != "texte"},
+            ensure_ascii=False,
+        )
+    )
     print()
 
 
 def main():
     documents = o.catalogue()
-    textes = {d["fichier"]: (o.DOCUMENTS / d["fichier"]).read_text(encoding="utf-8") for d in documents}
+    textes = {
+        d["fichier"]: (o.DOCUMENTS / d["fichier"]).read_text(encoding="utf-8")
+        for d in documents
+    }
     questions = o.questions()
     afficher_decoupages_et_preuves(documents, textes, questions)
     afficher_autres_tailles(documents, textes, questions)
