@@ -1,0 +1,18 @@
+{
+  "_aide": "La règle de promotion de v2, à écrire AVANT de lancer evaluer. Remplacez chaque null par un seuil. Une règle modifiée après l'évaluation est signalée dans la décision.",
+  "ecrite_par": null,
+  "exactitude_perte_max": null,
+  "_exactitude_perte_max": "le nombre maximal de réponses exactes que v2 peut perdre par rapport à v1, sur les 7 questions qui ont une réponse (0 : aucune régression)",
+  "fidelite_min": null,
+  "_fidelite_min": "la part minimale des citations de v2 qui désignent un extrait fourni, de 0 à 1 (le contrôle ne dit pas si l'extrait soutient l'affirmation)",
+  "sans_citation_max": null,
+  "_sans_citation_max": "le nombre maximal de réponses de v2 sans aucune citation, parmi les 7 qui ont une réponse (une réponse sans citation ne se vérifie pas, et n'entre pas dans la fidélité)",
+  "refus_absolu": true,
+  "_refus_absolu": "v2 doit refuser la question sans réponse (Q4), que v1 la refuse ou non : non négociable (S39)",
+  "faux_refus_max": null,
+  "_faux_refus_max": "le nombre maximal de questions qui ont une réponse et que v2 refuse à tort",
+  "cout_max": null,
+  "_cout_max": "le coût moyen maximal d'une question avec v2, en dollars",
+  "p95_max": null,
+  "_p95_max": "la durée maximale d'une réponse de v2 au p95, en secondes (sur 8 questions, le p95 est la plus lente)"
+}

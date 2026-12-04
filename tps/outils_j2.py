@@ -56,6 +56,7 @@ def charger_env() -> None:
         if not ligne or ligne.startswith("#") or "=" not in ligne:
             continue
         nom, valeur = ligne.split("=", 1)
+        valeur = re.sub(r"\s+#.*$", "", valeur)  # un commentaire en fin de ligne ne fait pas partie de la valeur
         valeur = valeur.strip().strip('"').strip("'")
         if valeur:
             os.environ.setdefault(nom.strip(), valeur)

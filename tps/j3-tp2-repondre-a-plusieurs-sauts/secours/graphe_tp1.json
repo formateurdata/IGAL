@@ -1,0 +1,3698 @@
+{
+ "contraintes": {
+  "Rame": "numero",
+  "OrdreTravail": "id",
+  "Capteur": "numero_serie",
+  "Lot": "id",
+  "Document": "id",
+  "Extrait": "id"
+ },
+ "noeuds": {
+  "Rame": [
+   {
+    "numero": 1,
+    "mise_en_service": "2015-02-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 2,
+    "mise_en_service": "2015-04-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 3,
+    "mise_en_service": "2015-06-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 4,
+    "mise_en_service": "2015-08-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 5,
+    "mise_en_service": "2015-10-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 6,
+    "mise_en_service": "2015-12-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 7,
+    "mise_en_service": "2016-02-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 8,
+    "mise_en_service": "2016-04-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 9,
+    "mise_en_service": "2016-06-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 10,
+    "mise_en_service": "2016-08-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 11,
+    "mise_en_service": "2016-10-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 12,
+    "mise_en_service": "2016-12-01",
+    "etat": "immobilisée"
+   },
+   {
+    "numero": 13,
+    "mise_en_service": "2017-02-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 14,
+    "mise_en_service": "2017-04-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 15,
+    "mise_en_service": "2017-06-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 16,
+    "mise_en_service": "2017-08-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 17,
+    "mise_en_service": "2017-10-01",
+    "etat": "en service"
+   },
+   {
+    "numero": 18,
+    "mise_en_service": "2017-12-01",
+    "etat": "en service"
+   }
+  ],
+  "OrdreTravail": [
+   {
+    "motif": "Signal de vitesse erroné sur l'essieu 3",
+    "id": "OT-2024-0611",
+    "type": "Remplacement du capteur de vitesse",
+    "statut": "terminé"
+   },
+   {
+    "motif": "Capteur de vitesse de l'essieu 1 remplacé",
+    "id": "OT-2024-0702",
+    "type": "Visite de niveau 2",
+    "statut": "terminé"
+   },
+   {
+    "motif": "Connecteur du capteur de l'essieu 2 endommagé",
+    "id": "OT-2025-0118",
+    "type": "Remplacement du capteur de vitesse",
+    "statut": "terminé"
+   },
+   {
+    "motif": "Capteur de vitesse de l'essieu 4 remplacé",
+    "id": "OT-2025-0240",
+    "type": "Visite de niveau 2",
+    "statut": "terminé"
+   },
+   {
+    "id": "OT-2025-0533",
+    "motif": "Fissure radiale de 23 mm sur un disque de l'essieu 2 ; disque remplacé",
+    "type": "Contrôle après freinages d'urgence",
+    "statut": "terminé"
+   },
+   {
+    "motif": "Capteurs de vitesse des essieux 1, 2 et 3 remplacés",
+    "id": "OT-2026-0042",
+    "type": "Visite de niveau 3",
+    "statut": "terminé"
+   },
+   {
+    "motif": "Signal de vitesse irrégulier sur l'essieu 2",
+    "id": "OT-2026-0108",
+    "type": "Remplacement du capteur de vitesse",
+    "statut": "terminé"
+   },
+   {
+    "motif": "Capteur de vitesse de l'essieu 4 remplacé",
+    "id": "OT-2026-0175",
+    "type": "Visite de niveau 1",
+    "statut": "terminé"
+   },
+   {
+    "motif": "Capteurs de vitesse des quatre essieux remplacés",
+    "id": "OT-2026-0301",
+    "type": "Visite de niveau 3",
+    "statut": "terminé"
+   },
+   {
+    "motif": "Jeu du capteur de l'essieu 2 sur son support, défauts d'antienrayage",
+    "id": "OT-2026-0790",
+    "type": "Remplacement du capteur de vitesse",
+    "statut": "terminé"
+   },
+   {
+    "motif": "Jeu du capteur de l'essieu 3 sur son support, défauts d'antienrayage",
+    "id": "OT-2026-0802",
+    "type": "Remplacement du capteur de vitesse",
+    "statut": "terminé"
+   },
+   {
+    "id": "OT-2026-0855",
+    "type": "Visite de niveau 1",
+    "statut": "terminé"
+   },
+   {
+    "motif": "Jeu du capteur de vitesse de l'essieu 2 ; capteur remplacé",
+    "id": "OT-2026-0866",
+    "type": "Visite de niveau 2",
+    "statut": "terminé"
+   },
+   {
+    "rapport": "RI-2026-0871",
+    "motif": "Capteur de vitesse CV-2210 en commande, livraison annoncée le 21 novembre 2026",
+    "id": "OT-2026-0871",
+    "type": "Visite de niveau 2",
+    "statut": "reporté"
+   },
+   {
+    "rapport": "RI-2026-0874",
+    "id": "OT-2026-0874",
+    "type": "Contrôle après freinage d'urgence",
+    "statut": "terminé"
+   },
+   {
+    "id": "OT-2026-0879",
+    "type": "Visite de niveau 2",
+    "statut": "ouvert"
+   }
+  ],
+  "Capteur": [
+   {
+    "pose_le": "2015-02-01",
+    "numero_serie": "S-1411-001",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-02-01",
+    "numero_serie": "S-1411-002",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-02-01",
+    "numero_serie": "S-1411-003",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-02-01",
+    "numero_serie": "S-1411-004",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-04-01",
+    "numero_serie": "S-1411-005",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-04-01",
+    "numero_serie": "S-1411-006",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-04-01",
+    "numero_serie": "S-1411-007",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-06-01",
+    "numero_serie": "S-1411-008",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-06-01",
+    "numero_serie": "S-1411-009",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-06-01",
+    "numero_serie": "S-1411-010",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-06-01",
+    "numero_serie": "S-1411-011",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-08-01",
+    "numero_serie": "S-1411-012",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-10-01",
+    "numero_serie": "S-1411-013",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-10-01",
+    "numero_serie": "S-1411-014",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-10-01",
+    "numero_serie": "S-1411-015",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-10-01",
+    "numero_serie": "S-1411-016",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-12-01",
+    "numero_serie": "S-1411-017",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-12-01",
+    "numero_serie": "S-1411-018",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-12-01",
+    "numero_serie": "S-1411-019",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2015-12-01",
+    "numero_serie": "S-1411-020",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-02-01",
+    "numero_serie": "S-1510-001",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-02-01",
+    "numero_serie": "S-1510-002",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-02-01",
+    "numero_serie": "S-1510-003",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-04-01",
+    "numero_serie": "S-1510-004",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-04-01",
+    "numero_serie": "S-1510-005",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-04-01",
+    "numero_serie": "S-1510-006",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-04-01",
+    "numero_serie": "S-1510-007",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-06-01",
+    "numero_serie": "S-1510-008",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-06-01",
+    "numero_serie": "S-1510-009",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-06-01",
+    "numero_serie": "S-1510-010",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-08-01",
+    "numero_serie": "S-1510-011",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-08-01",
+    "numero_serie": "S-1510-012",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-08-01",
+    "numero_serie": "S-1510-013",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-08-01",
+    "numero_serie": "S-1510-014",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-10-01",
+    "numero_serie": "S-1510-015",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-10-01",
+    "numero_serie": "S-1510-016",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-10-01",
+    "numero_serie": "S-1510-017",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-12-01",
+    "numero_serie": "S-1510-018",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-12-01",
+    "numero_serie": "S-1510-019",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2016-12-01",
+    "numero_serie": "S-1510-020",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-02-01",
+    "numero_serie": "S-1610-001",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-02-01",
+    "numero_serie": "S-1610-002",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-02-01",
+    "numero_serie": "S-1610-003",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-02-01",
+    "numero_serie": "S-1610-004",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-04-01",
+    "numero_serie": "S-1610-005",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-04-01",
+    "numero_serie": "S-1610-006",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-04-01",
+    "numero_serie": "S-1610-007",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-04-01",
+    "numero_serie": "S-1610-008",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-08-01",
+    "numero_serie": "S-1610-009",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-08-01",
+    "numero_serie": "S-1610-010",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-08-01",
+    "numero_serie": "S-1610-011",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-10-01",
+    "numero_serie": "S-1610-012",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-10-01",
+    "numero_serie": "S-1610-013",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-10-01",
+    "numero_serie": "S-1610-014",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-10-01",
+    "numero_serie": "S-1610-015",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-12-01",
+    "numero_serie": "S-1610-016",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-12-01",
+    "numero_serie": "S-1610-017",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-12-01",
+    "numero_serie": "S-1610-018",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2017-12-01",
+    "numero_serie": "S-1610-019",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2024-09-12",
+    "numero_serie": "S-2406-001",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2024-11-05",
+    "numero_serie": "S-2406-002",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2025-02-18",
+    "numero_serie": "S-2406-003",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2025-04-22",
+    "numero_serie": "S-2406-004",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2026-01-20",
+    "numero_serie": "S-2511-001",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2026-01-20",
+    "numero_serie": "S-2511-002",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2026-03-04",
+    "numero_serie": "S-2511-003",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2026-04-15",
+    "numero_serie": "S-2511-004",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2026-04-15",
+    "numero_serie": "S-2511-005",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2026-04-15",
+    "numero_serie": "S-2511-006",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2026-10-02",
+    "numero_serie": "S-2603-001",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2026-11-10",
+    "numero_serie": "S-2603-002",
+    "reference": "CV-2210"
+   },
+   {
+    "pose_le": "2026-10-09",
+    "numero_serie": "S-2603-003",
+    "reference": "CV-2210"
+   }
+  ],
+  "Lot": [
+   {
+    "reference": "CV-2210",
+    "fabrique_le": "2014-11-01",
+    "id": "2014-11"
+   },
+   {
+    "reference": "CV-2210",
+    "fabrique_le": "2015-10-01",
+    "id": "2015-10"
+   },
+   {
+    "reference": "CV-2210",
+    "fabrique_le": "2016-10-01",
+    "id": "2016-10"
+   },
+   {
+    "reference": "CV-2210",
+    "fabrique_le": "2024-06-01",
+    "id": "2024-06"
+   },
+   {
+    "reference": "CV-2210",
+    "fabrique_le": "2025-11-01",
+    "id": "2025-11"
+   },
+   {
+    "reference": "CV-2210",
+    "fabrique_le": "2026-03-01",
+    "id": "2026-03"
+   }
+  ],
+  "Document": [
+   {
+    "reference": "FICHE-FLOTTE",
+    "titre": "Caractéristiques des rames régionales",
+    "droits": "maintenance",
+    "id": "FICHE-FLOTTE v3",
+    "type": "fiche technique",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "GUIDE-ATELIER",
+    "titre": "Organisation des visites de maintenance",
+    "droits": "maintenance",
+    "id": "GUIDE-ATELIER v2",
+    "type": "guide d'atelier",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "NS-2025-31",
+    "titre": "Freinages d'urgence répétés",
+    "droits": "sécurité",
+    "id": "NS-2025-31 v1",
+    "type": "note de sécurité",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "NS-2026-14",
+    "titre": "Capteurs de vitesse CV-2210",
+    "droits": "sécurité",
+    "id": "NS-2026-14 v1",
+    "type": "note de sécurité",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0388",
+    "titre": "Inspection des bogies",
+    "droits": "maintenance",
+    "id": "PR-MAINT-0388 v1",
+    "type": "procédure",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "titre": "Contrôle des disques de frein des rames régionales",
+    "droits": "maintenance",
+    "id": "PR-MAINT-0412 v2",
+    "type": "procédure",
+    "version": 2,
+    "statut": "retirée"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "titre": "Contrôle des disques de frein des rames régionales",
+    "droits": "maintenance",
+    "id": "PR-MAINT-0412 v3",
+    "type": "procédure",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0415",
+    "titre": "Contrôle et remplacement des garnitures de frein",
+    "droits": "maintenance",
+    "id": "PR-MAINT-0415 v2",
+    "type": "procédure",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0421",
+    "titre": "Remplacement du capteur de vitesse CV-2210",
+    "droits": "maintenance",
+    "id": "PR-MAINT-0421 v1",
+    "type": "procédure",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0422",
+    "titre": "Remplacement du capteur de température CT-3300",
+    "droits": "maintenance",
+    "id": "PR-MAINT-0422 v1",
+    "type": "procédure",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0423",
+    "titre": "Remplacement du capteur de pression CP-1450",
+    "droits": "maintenance",
+    "id": "PR-MAINT-0423 v1",
+    "type": "procédure",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0430",
+    "titre": "Graissage des boîtes d'essieu",
+    "droits": "maintenance",
+    "id": "PR-MAINT-0430 v2",
+    "type": "procédure",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0440",
+    "titre": "Contrôle du pantographe et des bandes de frottement",
+    "droits": "maintenance",
+    "id": "PR-MAINT-0440 v1",
+    "type": "procédure",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0450",
+    "titre": "Contrôle des portes d'accès voyageurs",
+    "droits": "maintenance",
+    "id": "PR-MAINT-0450 v1",
+    "type": "procédure",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0460",
+    "titre": "Essai de freinage statique",
+    "droits": "maintenance",
+    "id": "PR-MAINT-0460 v1",
+    "type": "procédure",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0470",
+    "titre": "Entretien de la climatisation de la salle voyageurs",
+    "droits": "maintenance",
+    "id": "PR-MAINT-0470 v1",
+    "type": "procédure",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "REX-2025-07",
+    "titre": "Fissures de disques après des freinages d'urgence répétés",
+    "droits": "maintenance",
+    "id": "REX-2025-07 v1",
+    "type": "retour d'expérience",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "REX-2026-02",
+    "titre": "Jeu des capteurs de vitesse CV-2210",
+    "droits": "maintenance",
+    "id": "REX-2026-02 v1",
+    "type": "retour d'expérience",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "RI-2026-0871",
+    "titre": "Rapport d'intervention RI-2026-0871",
+    "droits": "maintenance",
+    "id": "RI-2026-0871 v1",
+    "type": "rapport d'intervention",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "RI-2026-0874",
+    "titre": "Rapport d'intervention RI-2026-0874",
+    "droits": "maintenance",
+    "id": "RI-2026-0874 v1",
+    "type": "rapport d'intervention",
+    "version": 1,
+    "statut": "en vigueur"
+   }
+  ],
+  "Extrait": [
+   {
+    "reference": "FICHE-FLOTTE",
+    "droits": "maintenance",
+    "texte": "# FICHE-FLOTTE · Caractéristiques des rames régionales\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction du matériel roulant |\n| Version | 3 |\n| Date | 1er février 2026 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "FICHE-FLOTTE-v3-s0",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "FICHE-FLOTTE",
+    "droits": "maintenance",
+    "texte": "## 1. La flotte\n\nL'exploitant compte 18 rames régionales, numérotées de 1 à 18, mises en service entre 2015 et 2017. Elles circulent sur les lignes régionales électrifiées en 25 kV.",
+    "section": "1. La flotte",
+    "id": "FICHE-FLOTTE-v3-s1",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "FICHE-FLOTTE",
+    "droits": "maintenance",
+    "section": "2. Caractéristiques techniques",
+    "texte": "## 2. Caractéristiques techniques\n\n| Caractéristique | Valeur |\n|---|---|\n| Composition | 2 caisses sur 2 bogies, soit 4 essieux |\n| Vitesse maximale | 160 km/h |\n| Masse à vide | 112 tonnes |\n| Freinage | Disques sur chaque essieu, antienrayage, frein électrique de récupération |\n| Capteurs par rame | 4 capteurs de vitesse CV-2210, 8 capteurs de température CT-3300, 2 capteurs de pression CP-1450 |",
+    "id": "FICHE-FLOTTE-v3-s2",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "FICHE-FLOTTE",
+    "droits": "maintenance",
+    "section": "3. Aménagement intérieur",
+    "texte": "## 3. Aménagement intérieur\n\nChaque rame offre 160 places assises en disposition 2 + 2, deux emplacements pour fauteuil roulant, quatre emplacements pour vélos et des toilettes accessibles. Les salles voyageurs sont climatisées et équipées d'écrans d'information.",
+    "id": "FICHE-FLOTTE-v3-s3",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "FICHE-FLOTTE",
+    "droits": "maintenance",
+    "texte": "## 4. Accès\n\nHuit portes d'accès voyageurs, quatre par face, avec comble-lacune.",
+    "section": "4. Accès",
+    "id": "FICHE-FLOTTE-v3-s4",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "GUIDE-ATELIER",
+    "droits": "maintenance",
+    "texte": "# GUIDE-ATELIER · Organisation des visites de maintenance\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la maintenance du matériel roulant |\n| Version | 2 |\n| Date | 15 janvier 2026 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "GUIDE-ATELIER-v2-s0",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "GUIDE-ATELIER",
+    "droits": "maintenance",
+    "section": "1. Les trois niveaux de visite",
+    "texte": "## 1. Les trois niveaux de visite\n\n| Niveau | Nature | Contenu principal |\n|---|---|---|\n| Niveau 1 | Contrôle courant, en quelques heures | Pantographe, portes, aspect des garnitures, défauts signalés par les conducteurs |\n| Niveau 2 | Visite approfondie, sur une journée | Disques et garnitures de frein, bogies, graissage, essais |\n| Niveau 3 | Révision lourde, sur plusieurs semaines | Démontage des bogies, révision des moteurs et de la chaîne de traction |\n\nLa périodicité de chaque contrôle est fixée par la procédure qui le décrit : le guide ne la reprend pas, pour éviter deux valeurs contradictoires.",
+    "id": "GUIDE-ATELIER-v2-s1",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "GUIDE-ATELIER",
+    "droits": "maintenance",
+    "section": "2. Déroulement d'une visite",
+    "texte": "## 2. Déroulement d'une visite\n\n1. Le chef d'équipe ouvre les ordres de travail de la visite dans la GMAO.\n2. Les techniciens appliquent les procédures en vigueur, dans la version publiée dans la gestion documentaire.\n3. Chaque technicien rédige son rapport d'intervention.\n4. Le chef d'équipe valide les rapports : la rame ne quitte l'atelier qu'après cette validation.",
+    "id": "GUIDE-ATELIER-v2-s2",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "GUIDE-ATELIER",
+    "droits": "maintenance",
+    "section": "3. Documents de référence",
+    "texte": "## 3. Documents de référence\n\nSeules les versions en vigueur des procédures s'appliquent. Une version retirée reste consultable dans les archives, mais ne doit plus être utilisée.",
+    "id": "GUIDE-ATELIER-v2-s3",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "NS-2025-31",
+    "droits": "sécurité",
+    "texte": "# Note de sécurité NS-2025-31 · Freinages d'urgence répétés\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la sécurité ferroviaire |\n| Version | 1 |\n| Date | 3 octobre 2025 |\n| Diffusion | Restreinte : personnel habilité sécurité |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "NS-2025-31-v1-s0",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "NS-2025-31",
+    "droits": "sécurité",
+    "texte": "## 1. Objet\n\nPlusieurs fissures radiales ont été constatées sur des disques de frein après des freinages d'urgence rapprochés (retour d'expérience REX-2025-07).",
+    "section": "1. Objet",
+    "id": "NS-2025-31-v1-s1",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "NS-2025-31",
+    "droits": "sécurité",
+    "texte": "## 2. Mesure\n\nToute rame qui a subi deux freinages d'urgence en moins de 24 heures est retirée du service à son arrivée au terminus. Ses disques sont contrôlés selon PR-MAINT-0412 avant toute nouvelle circulation.",
+    "section": "2. Mesure",
+    "id": "NS-2025-31-v1-s2",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "NS-2025-31",
+    "droits": "sécurité",
+    "section": "3. Traçabilité",
+    "texte": "## 3. Traçabilité\n\nLe régulateur signale chaque freinage d'urgence à l'atelier, avec le numéro de la rame et l'heure. L'atelier ouvre un ordre de travail de contrôle dans la GMAO.\n\nLe responsable de la sécurité ferroviaire, le 3 octobre 2025.",
+    "id": "NS-2025-31-v1-s3",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "NS-2026-14",
+    "droits": "sécurité",
+    "texte": "# Note de sécurité NS-2026-14 · Capteurs de vitesse CV-2210\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la sécurité ferroviaire |\n| Version | 1 |\n| Date | 6 novembre 2026 |\n| Diffusion | Restreinte : personnel habilité sécurité |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "NS-2026-14-v1-s0",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "NS-2026-14",
+    "droits": "sécurité",
+    "texte": "## 1. Objet\n\nDes capteurs de vitesse CV-2210 du lot 2025-11 présentent un jeu de fixation sur leur support. Ce jeu peut fausser le signal de vitesse transmis au système d'antienrayage, et allonger la distance de freinage sur rail glissant.",
+    "section": "1. Objet",
+    "id": "NS-2026-14-v1-s1",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "NS-2026-14",
+    "droits": "sécurité",
+    "section": "2. Rames concernées",
+    "texte": "## 2. Rames concernées\n\n| Rame | Essieux équipés de capteurs du lot 2025-11 |\n|---|---|\n| 4 | 1 et 3 |\n| 9 | 2 |\n| 12 | 4 |\n| 15 | 1, 2 et 4 |",
+    "id": "NS-2026-14-v1-s2",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "NS-2026-14",
+    "droits": "sécurité",
+    "section": "3. Mesures immédiates",
+    "texte": "## 3. Mesures immédiates\n\n1. Contrôler le serrage et le jeu de chaque capteur du lot 2025-11 à la prochaine visite, et au plus tard le 15 décembre 2026.\n2. Remplacer tout capteur qui présente un jeu. Seuls les capteurs CV-2210 du lot 2026-03 ou d'un lot postérieur sont acceptés en remplacement.\n3. Après remplacement, réaliser un essai du signal de vitesse au banc et le consigner dans la GMAO avant toute remise en service.",
+    "id": "NS-2026-14-v1-s3",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "NS-2026-14",
+    "droits": "sécurité",
+    "texte": "## 4. Diffusion\n\nCette note est remise aux chefs d'équipe habilités sécurité de chaque atelier. Elle reste en vigueur jusqu'au remplacement de tous les capteurs du lot 2025-11.\n\nLe responsable de la sécurité ferroviaire, le 6 novembre 2026.",
+    "section": "4. Diffusion",
+    "id": "NS-2026-14-v1-s4",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0388",
+    "droits": "maintenance",
+    "texte": "# PR-MAINT-0388 · Inspection des bogies\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la maintenance du matériel roulant |\n| Version | 1 |\n| Date d'application | 12 juin 2023 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "PR-MAINT-0388-v1-s0",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0388",
+    "droits": "maintenance",
+    "texte": "## 1. Objet\n\nCette procédure décrit l'inspection visuelle et dimensionnelle des deux bogies de chaque rame : châssis, suspensions, amortisseurs, boîtes d'essieu et équipements portés.",
+    "section": "1. Objet",
+    "id": "PR-MAINT-0388-v1-s1",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0388",
+    "droits": "maintenance",
+    "section": "2. Domaine d'application",
+    "texte": "## 2. Domaine d'application\n\nElle s'applique à toutes les rames de la flotte régionale lors de la visite de niveau 2. Le bogie 1 porte les essieux 1 et 2, le bogie 2 porte les essieux 3 et 4.",
+    "id": "PR-MAINT-0388-v1-s2",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0388",
+    "droits": "maintenance",
+    "texte": "## 3. Prérequis\n\nLes capteurs portés par le bogie (capteurs de vitesse CV-2210, capteurs de température CT-3300) doivent être en place et en état de fonctionner. Un capteur à remplacer est remplacé avant l'inspection : l'inspection d'un bogie dont un capteur est déposé n'est pas valable.",
+    "section": "3. Prérequis",
+    "id": "PR-MAINT-0388-v1-s3",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0388",
+    "droits": "maintenance",
+    "texte": "## 4. Sécurité\n\nAvant toute intervention, le technicien applique les cinq points de sécurité de la procédure PR-MAINT-0412 : rame sur une voie équipée d'une fosse, rame consignée avec cadenas personnel, absence de tension vérifiée sur la caténaire, cales posées, ordre de travail ouvert dans la GMAO.",
+    "section": "4. Sécurité",
+    "id": "PR-MAINT-0388-v1-s4",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0388",
+    "droits": "maintenance",
+    "section": "5. Points d'inspection",
+    "texte": "## 5. Points d'inspection\n\n| Organe | Contrôle | Critère de rejet |\n|---|---|---|\n| Châssis de bogie | Recherche de fissures à la lampe | Toute fissure |\n| Ressorts de suspension primaire | Aspect, hauteur sous charge | Ressort cassé ou hauteur hors tolérance |\n| Amortisseurs | Fuite d'huile, fixations | Fuite active ou fixation desserrée |\n| Boîtes d'essieu | Fuite de graisse, échauffement | Fuite ou trace d'échauffement |\n| Supports de capteurs | Serrage, jeu | Tout jeu perceptible à la main |",
+    "id": "PR-MAINT-0388-v1-s5",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0388",
+    "droits": "maintenance",
+    "section": "6. Fin d'intervention",
+    "texte": "## 6. Fin d'intervention\n\nToute anomalie est consignée dans le rapport d'intervention avec une photo. Un critère de rejet atteint entraîne l'immobilisation de la rame jusqu'à réparation.",
+    "id": "PR-MAINT-0388-v1-s6",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "texte": "# PR-MAINT-0412 · Contrôle des disques de frein des rames régionales\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la maintenance du matériel roulant |\n| Version | 2 |\n| Date d'application | 15 septembre 2024 |\n| Remplace | PR-MAINT-0412 version 1 du 4 avril 2023 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "PR-MAINT-0412-v2-s0",
+    "version": 2,
+    "statut": "retirée"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "texte": "## 1. Objet\n\nCette procédure décrit le contrôle des disques de frein montés sur les essieux des rames régionales : mesure de l'épaisseur, recherche des fissures et des traces de surchauffe, décision de maintien en service ou de remplacement.",
+    "section": "1. Objet",
+    "id": "PR-MAINT-0412-v2-s1",
+    "version": 2,
+    "statut": "retirée"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "section": "2. Domaine d'application",
+    "texte": "## 2. Domaine d'application\n\nElle s'applique à toutes les rames de la flotte régionale, numérotées de 1 à 18, lors de la visite de niveau 2. Cette visite a lieu tous les 30 000 kilomètres ou tous les trois mois, selon la première échéance atteinte.",
+    "id": "PR-MAINT-0412-v2-s2",
+    "version": 2,
+    "statut": "retirée"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "texte": "## 3. Sécurité\n\nAvant toute intervention, le technicien :\n\n1. vérifie que la rame est placée sur une voie de l'atelier équipée d'une fosse ;\n2. consigne la rame et pose son cadenas personnel sur le dispositif de consignation ;\n3. vérifie l'absence de tension sur la caténaire au moyen du vérificateur d'absence de tension ;\n4. pose les cales de part et d'autre de deux essieux ;\n5. ouvre l'ordre de travail dans la GMAO et y reporte le numéro de la rame.\n\nAucune mesure ne commence tant que ces cinq points ne sont pas réalisés.",
+    "section": "3. Sécurité",
+    "id": "PR-MAINT-0412-v2-s3",
+    "version": 2,
+    "statut": "retirée"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "texte": "## 4. Outillage\n\n- Comparateur d'épaisseur étalonné, avec son certificat d'étalonnage en cours de validité\n- Lampe d'inspection et miroir orientable\n- Jauge de fissures graduée en millimètres\n- Gabarit de contrôle FRN-4471\n- Tablette de saisie connectée à la GMAO",
+    "section": "4. Outillage",
+    "id": "PR-MAINT-0412-v2-s4",
+    "version": 2,
+    "statut": "retirée"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "section": "5. Mode opératoire",
+    "texte": "## 5. Mode opératoire\n\n### 5.1 Mesure de l'épaisseur\n\nMesurer l'épaisseur de chaque disque en trois points répartis à 120 degrés, sur le rayon moyen de la piste de frottement. Retenir la plus petite des trois valeurs. Saisir les mesures dans la GMAO, disque par disque, en indiquant l'essieu et le côté.\n\n### 5.2 Recherche des fissures\n\nNettoyer la piste de frottement, puis l'inspecter à la lampe. Mesurer chaque fissure avec la jauge. Distinguer les fissures radiales, qui partent du bord du disque vers son centre, du faïençage, un réseau de fissures superficielles sans orientation particulière.\n\n### 5.3 Recherche des traces de surchauffe\n\nRechercher les colorations bleues ou violacées et les dépôts de matériau de garniture sur la piste. Une trace de surchauffe impose de contrôler aussi les garnitures de frein de l'essieu concerné.",
+    "id": "PR-MAINT-0412-v2-s5",
+    "version": 2,
+    "statut": "retirée"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "section": "6. Critères d'acceptation",
+    "texte": "## 6. Critères d'acceptation\n\n| Constat | Seuil | Décision |\n|---|---|---|\n| Épaisseur de la piste | 17 mm ou plus | Maintien en service |\n| Épaisseur de la piste | Moins de 17 mm | Remplacement du disque avant remise en service |\n| Fissure radiale | Moins de 20 mm | Maintien en service, nouveau contrôle à la visite suivante |\n| Fissure radiale | 20 mm ou plus | Immobilisation de la rame et information du responsable de la maintenance |\n| Faïençage | Toute étendue | Maintien en service, photo jointe au rapport |\n| Trace de surchauffe | Présente | Contrôle des garnitures de l'essieu |",
+    "id": "PR-MAINT-0412-v2-s6",
+    "version": 2,
+    "statut": "retirée"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "section": "7. Fin d'intervention",
+    "texte": "## 7. Fin d'intervention\n\nLe technicien consigne dans le rapport d'intervention les mesures, les anomalies constatées et les pièces remplacées. Le chef d'équipe valide le rapport dans la GMAO. La rame ne peut être remise en service qu'après cette validation, et seulement si aucun critère d'immobilisation n'est atteint.",
+    "id": "PR-MAINT-0412-v2-s7",
+    "version": 2,
+    "statut": "retirée"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "section": "8. Historique des versions",
+    "texte": "## 8. Historique des versions\n\n| Version | Date | Modification |\n|---|---|---|\n| 1 | 4 avril 2023 | Création |\n| 2 | 15 septembre 2024 | Seuil de fissure radiale abaissé de 25 à 20 mm |",
+    "id": "PR-MAINT-0412-v2-s8",
+    "version": 2,
+    "statut": "retirée"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "texte": "# PR-MAINT-0412 · Contrôle des disques de frein des rames régionales\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la maintenance du matériel roulant |\n| Version | 3 |\n| Date d'application | 2 mars 2026 |\n| Remplace | PR-MAINT-0412 version 2 du 15 septembre 2024 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "PR-MAINT-0412-v3-s0",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "texte": "## 1. Objet\n\nCette procédure décrit le contrôle des disques de frein montés sur les essieux des rames régionales : mesure de l'épaisseur, recherche des fissures et des traces de surchauffe, décision de maintien en service ou de remplacement.",
+    "section": "1. Objet",
+    "id": "PR-MAINT-0412-v3-s1",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "section": "2. Domaine d'application",
+    "texte": "## 2. Domaine d'application\n\nElle s'applique à toutes les rames de la flotte régionale, numérotées de 1 à 18, lors de la visite de niveau 2. Cette visite a lieu tous les 25 000 kilomètres ou tous les trois mois, selon la première échéance atteinte. Elle s'applique aussi après tout freinage d'urgence signalé par le conducteur.",
+    "id": "PR-MAINT-0412-v3-s2",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "texte": "## 3. Sécurité\n\nAvant toute intervention, le technicien :\n\n1. vérifie que la rame est placée sur une voie de l'atelier équipée d'une fosse ;\n2. consigne la rame et pose son cadenas personnel sur le dispositif de consignation ;\n3. vérifie l'absence de tension sur la caténaire au moyen du vérificateur d'absence de tension ;\n4. pose les cales de part et d'autre de deux essieux ;\n5. ouvre l'ordre de travail dans la GMAO et y reporte le numéro de la rame.\n\nAucune mesure ne commence tant que ces cinq points ne sont pas réalisés.",
+    "section": "3. Sécurité",
+    "id": "PR-MAINT-0412-v3-s3",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "texte": "## 4. Outillage\n\n- Comparateur d'épaisseur étalonné, avec son certificat d'étalonnage en cours de validité\n- Lampe d'inspection et miroir orientable\n- Jauge de fissures graduée en millimètres\n- Gabarit de contrôle FRN-4471\n- Tablette de saisie connectée à la GMAO",
+    "section": "4. Outillage",
+    "id": "PR-MAINT-0412-v3-s4",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "section": "5. Mode opératoire",
+    "texte": "## 5. Mode opératoire\n\n### 5.1 Mesure de l'épaisseur\n\nMesurer l'épaisseur de chaque disque en trois points répartis à 120 degrés, sur le rayon moyen de la piste de frottement. Retenir la plus petite des trois valeurs. Saisir les mesures dans la GMAO, disque par disque, en indiquant l'essieu et le côté.\n\n### 5.2 Recherche des fissures\n\nNettoyer la piste de frottement, puis l'inspecter à la lampe. Mesurer chaque fissure avec la jauge. Distinguer les fissures radiales, qui partent du bord du disque vers son centre, du faïençage, un réseau de fissures superficielles sans orientation particulière.\n\n### 5.3 Recherche des traces de surchauffe\n\nRechercher les colorations bleues ou violacées et les dépôts de matériau de garniture sur la piste. Une trace de surchauffe impose de contrôler aussi les garnitures de frein de l'essieu concerné.",
+    "id": "PR-MAINT-0412-v3-s5",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "section": "6. Critères d'acceptation",
+    "texte": "## 6. Critères d'acceptation\n\n| Constat | Seuil | Décision |\n|---|---|---|\n| Épaisseur de la piste | 17 mm ou plus | Maintien en service |\n| Épaisseur de la piste | Moins de 17 mm | Remplacement du disque avant remise en service |\n| Fissure radiale | Moins de 20 mm | Maintien en service, nouveau contrôle à la visite suivante |\n| Fissure radiale | 20 mm ou plus | Immobilisation de la rame et information du responsable de la maintenance |\n| Faïençage | Toute étendue | Maintien en service, photo jointe au rapport |\n| Trace de surchauffe | Présente | Contrôle des garnitures de l'essieu |",
+    "id": "PR-MAINT-0412-v3-s6",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "section": "7. Fin d'intervention",
+    "texte": "## 7. Fin d'intervention\n\nLe technicien consigne dans le rapport d'intervention les mesures, les anomalies constatées et les pièces remplacées. Le chef d'équipe valide le rapport dans la GMAO. La rame ne peut être remise en service qu'après cette validation, et seulement si aucun critère d'immobilisation n'est atteint.",
+    "id": "PR-MAINT-0412-v3-s7",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0412",
+    "droits": "maintenance",
+    "section": "8. Historique des versions",
+    "texte": "## 8. Historique des versions\n\n| Version | Date | Modification |\n|---|---|---|\n| 1 | 4 avril 2023 | Création |\n| 2 | 15 septembre 2024 | Seuil de fissure radiale abaissé de 25 à 20 mm |\n| 3 | 2 mars 2026 | Visite tous les 25 000 km au lieu de 30 000 km ; contrôle ajouté après un freinage d'urgence |",
+    "id": "PR-MAINT-0412-v3-s8",
+    "version": 3,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0415",
+    "droits": "maintenance",
+    "texte": "# PR-MAINT-0415 · Contrôle et remplacement des garnitures de frein\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la maintenance du matériel roulant |\n| Version | 2 |\n| Date d'application | 10 janvier 2025 |\n| Remplace | PR-MAINT-0415 version 1 du 4 avril 2023 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "PR-MAINT-0415-v2-s0",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0415",
+    "droits": "maintenance",
+    "texte": "## 1. Objet\n\nCette procédure décrit le contrôle de l'usure des garnitures de frein, qui viennent serrer les disques de chaque essieu, et leur remplacement.",
+    "section": "1. Objet",
+    "id": "PR-MAINT-0415-v2-s1",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0415",
+    "droits": "maintenance",
+    "section": "2. Domaine d'application",
+    "texte": "## 2. Domaine d'application\n\nElle s'applique à toutes les rames de la flotte régionale lors de la visite de niveau 2, et chaque fois qu'une trace de surchauffe a été constatée sur un disque selon PR-MAINT-0412.",
+    "id": "PR-MAINT-0415-v2-s2",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0415",
+    "droits": "maintenance",
+    "texte": "## 3. Sécurité\n\nAvant toute intervention, le technicien applique les cinq points de sécurité de la procédure PR-MAINT-0412 : rame sur une voie équipée d'une fosse, rame consignée avec cadenas personnel, absence de tension vérifiée sur la caténaire, cales posées, ordre de travail ouvert dans la GMAO. Le frein de stationnement est desserré avant la dépose des garnitures.",
+    "section": "3. Sécurité",
+    "id": "PR-MAINT-0415-v2-s3",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0415",
+    "droits": "maintenance",
+    "texte": "## 4. Outillage\n\n- Pied à coulisse ou jauge d'usure GU-15\n- Clé dynamométrique de 10 à 60 N·m\n- Extracteur de garniture EX-220\n- Tablette de saisie connectée à la GMAO",
+    "section": "4. Outillage",
+    "id": "PR-MAINT-0415-v2-s4",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0415",
+    "droits": "maintenance",
+    "section": "5. Critères d'usure",
+    "texte": "## 5. Critères d'usure\n\n| Épaisseur de garniture mesurée | Décision |\n|---|---|\n| 10 mm ou plus | Maintien en service |\n| De 5 mm à moins de 10 mm | Maintien en service, contrôle à chaque visite de niveau 1 |\n| Moins de 5 mm | Remplacement des deux garnitures de l'essieu avant remise en service |\n| Garniture fissurée ou décollée de son support | Remplacement immédiat, quelle que soit l'épaisseur |\n\nL'épaisseur se mesure au point le plus mince de la garniture, hors support métallique.",
+    "id": "PR-MAINT-0415-v2-s5",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0415",
+    "droits": "maintenance",
+    "section": "6. Remplacement",
+    "texte": "## 6. Remplacement\n\n1. Desserrer le frein et écarter l'étrier au moyen de l'extracteur EX-220.\n2. Déposer les deux garnitures du disque. On remplace toujours les deux garnitures d'un même disque ensemble.\n3. Contrôler l'état du disque selon PR-MAINT-0412 avant la pose.\n4. Poser les garnitures neuves, puis serrer les goupilles de maintien au couple de 35 N·m.\n5. Réaliser trois serrages et desserrages à vide, puis l'essai de freinage statique selon PR-MAINT-0460.",
+    "id": "PR-MAINT-0415-v2-s6",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0415",
+    "droits": "maintenance",
+    "section": "7. Fin d'intervention",
+    "texte": "## 7. Fin d'intervention\n\nLe technicien consigne dans le rapport d'intervention les épaisseurs mesurées, essieu par essieu, et les garnitures remplacées. Le chef d'équipe valide le rapport dans la GMAO.",
+    "id": "PR-MAINT-0415-v2-s7",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0421",
+    "droits": "maintenance",
+    "texte": "# PR-MAINT-0421 · Remplacement du capteur de vitesse CV-2210\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la maintenance du matériel roulant |\n| Version | 1 |\n| Date d'application | 20 septembre 2023 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "PR-MAINT-0421-v1-s0",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0421",
+    "droits": "maintenance",
+    "texte": "## 1. Objet\n\nCette procédure décrit la dépose et la repose du capteur de vitesse CV-2210, qui transmet la vitesse de rotation de l'essieu au système d'antienrayage et à l'enregistreur de bord.",
+    "section": "1. Objet",
+    "id": "PR-MAINT-0421-v1-s1",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0421",
+    "droits": "maintenance",
+    "section": "2. Domaine d'application",
+    "texte": "## 2. Domaine d'application\n\nElle s'applique à toutes les rames de la flotte régionale quand un capteur de vitesse est défectueux, transmet un signal erroné, ou présente un jeu sur son support. Chaque essieu porte un capteur de vitesse, monté sur la boîte d'essieu.",
+    "id": "PR-MAINT-0421-v1-s2",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0421",
+    "droits": "maintenance",
+    "texte": "## 3. Sécurité\n\nAvant toute intervention, le technicien applique les cinq points de sécurité de la procédure PR-MAINT-0412 : rame sur une voie équipée d'une fosse, rame consignée avec cadenas personnel, absence de tension vérifiée sur la caténaire, cales posées, ordre de travail ouvert dans la GMAO. Le circuit de l'antienrayage est isolé à son disjoncteur.",
+    "section": "3. Sécurité",
+    "id": "PR-MAINT-0421-v1-s3",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0421",
+    "droits": "maintenance",
+    "section": "4. Remplacer le capteur",
+    "texte": "## 4. Remplacer le capteur\n\n1. Débrancher le connecteur du capteur CV-2210 et protéger la fiche avec un bouchon.\n2. Déposer les deux vis de fixation M8 du support, puis le capteur.\n3. Nettoyer la face d'appui du support et vérifier que le support lui-même ne présente aucun jeu.\n4. Poser le capteur CV-2210 neuf avec un joint neuf.\n5. Régler l'entrefer entre le capteur et la roue phonique à 0,8 mm, à 0,1 mm près, avec la cale d'épaisseur.\n6. Serrer les deux vis au couple de 25 N·m, puis rebrancher le connecteur.",
+    "id": "PR-MAINT-0421-v1-s4",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0421",
+    "droits": "maintenance",
+    "texte": "## 5. Essais\n\nRéaliser l'essai du signal de vitesse au banc : le signal doit être régulier de 5 à 160 km/h simulés. Le résultat de l'essai est consigné dans la GMAO avant toute remise en service.",
+    "section": "5. Essais",
+    "id": "PR-MAINT-0421-v1-s5",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0421",
+    "droits": "maintenance",
+    "section": "6. Fin d'intervention",
+    "texte": "## 6. Fin d'intervention\n\nLe technicien consigne dans le rapport d'intervention la référence et le numéro de lot du capteur posé. Le capteur déposé est étiqueté et renvoyé au magasin pour expertise.",
+    "id": "PR-MAINT-0421-v1-s6",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0422",
+    "droits": "maintenance",
+    "texte": "# PR-MAINT-0422 · Remplacement du capteur de température CT-3300\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la maintenance du matériel roulant |\n| Version | 1 |\n| Date d'application | 20 septembre 2023 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "PR-MAINT-0422-v1-s0",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0422",
+    "droits": "maintenance",
+    "texte": "## 1. Objet\n\nCette procédure décrit la dépose et la repose du capteur de température CT-3300, qui surveille la température de la boîte d'essieu et alerte le conducteur en cas d'échauffement.",
+    "section": "1. Objet",
+    "id": "PR-MAINT-0422-v1-s1",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0422",
+    "droits": "maintenance",
+    "section": "2. Domaine d'application",
+    "texte": "## 2. Domaine d'application\n\nElle s'applique à toutes les rames de la flotte régionale quand un capteur de température est défectueux, transmet un signal erroné, ou présente un jeu sur son support. Chaque boîte d'essieu porte un capteur de température.",
+    "id": "PR-MAINT-0422-v1-s2",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0422",
+    "droits": "maintenance",
+    "texte": "## 3. Sécurité\n\nAvant toute intervention, le technicien applique les cinq points de sécurité de la procédure PR-MAINT-0412 : rame sur une voie équipée d'une fosse, rame consignée avec cadenas personnel, absence de tension vérifiée sur la caténaire, cales posées, ordre de travail ouvert dans la GMAO. Le circuit de surveillance des boîtes d'essieu est isolé à son disjoncteur.",
+    "section": "3. Sécurité",
+    "id": "PR-MAINT-0422-v1-s3",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0422",
+    "droits": "maintenance",
+    "section": "4. Remplacer le capteur",
+    "texte": "## 4. Remplacer le capteur\n\n1. Débrancher le connecteur du capteur CT-3300 et protéger la fiche avec un bouchon.\n2. Déposer les deux vis de fixation M6 du support, puis le capteur.\n3. Nettoyer la face d'appui du support et vérifier que le support lui-même ne présente aucun jeu.\n4. Poser le capteur CT-3300 neuf avec un joint neuf.\n5. Enduire la sonde de pâte thermique avant de l'engager dans son logement.\n6. Serrer les deux vis au couple de 10 N·m, puis rebrancher le connecteur.",
+    "id": "PR-MAINT-0422-v1-s4",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0422",
+    "droits": "maintenance",
+    "texte": "## 5. Essais\n\nVérifier sur l'écran de diagnostic que la température affichée est celle de l'atelier, à 3 °C près. Le résultat de l'essai est consigné dans la GMAO avant toute remise en service.",
+    "section": "5. Essais",
+    "id": "PR-MAINT-0422-v1-s5",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0422",
+    "droits": "maintenance",
+    "section": "6. Fin d'intervention",
+    "texte": "## 6. Fin d'intervention\n\nLe technicien consigne dans le rapport d'intervention la référence et le numéro de lot du capteur posé. Le capteur déposé est étiqueté et renvoyé au magasin pour expertise.",
+    "id": "PR-MAINT-0422-v1-s6",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0423",
+    "droits": "maintenance",
+    "texte": "# PR-MAINT-0423 · Remplacement du capteur de pression CP-1450\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la maintenance du matériel roulant |\n| Version | 1 |\n| Date d'application | 5 octobre 2023 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "PR-MAINT-0423-v1-s0",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0423",
+    "droits": "maintenance",
+    "texte": "## 1. Objet\n\nCette procédure décrit la dépose et la repose du capteur de pression CP-1450, qui mesure la pression dans le cylindre de frein et la transmet au calculateur de freinage.",
+    "section": "1. Objet",
+    "id": "PR-MAINT-0423-v1-s1",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0423",
+    "droits": "maintenance",
+    "section": "2. Domaine d'application",
+    "texte": "## 2. Domaine d'application\n\nElle s'applique à toutes les rames de la flotte régionale quand un capteur de pression est défectueux, transmet un signal erroné, ou présente un jeu sur son support. Chaque bogie porte un capteur de pression, monté sur la conduite du cylindre de frein.",
+    "id": "PR-MAINT-0423-v1-s2",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0423",
+    "droits": "maintenance",
+    "texte": "## 3. Sécurité\n\nAvant toute intervention, le technicien applique les cinq points de sécurité de la procédure PR-MAINT-0412 : rame sur une voie équipée d'une fosse, rame consignée avec cadenas personnel, absence de tension vérifiée sur la caténaire, cales posées, ordre de travail ouvert dans la GMAO. Le circuit pneumatique du bogie est isolé et mis à l'air libre.",
+    "section": "3. Sécurité",
+    "id": "PR-MAINT-0423-v1-s3",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0423",
+    "droits": "maintenance",
+    "section": "4. Remplacer le capteur",
+    "texte": "## 4. Remplacer le capteur\n\n1. Débrancher le connecteur du capteur CP-1450 et protéger la fiche avec un bouchon.\n2. Déposer les deux vis de fixation M10 du support, puis le capteur.\n3. Nettoyer la face d'appui du support et vérifier que le support lui-même ne présente aucun jeu.\n4. Poser le capteur CP-1450 neuf avec un joint neuf.\n5. Purger la conduite du cylindre de frein avant de remettre le circuit sous pression.\n6. Serrer les deux vis au couple de 30 N·m, puis rebrancher le connecteur.",
+    "id": "PR-MAINT-0423-v1-s4",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0423",
+    "droits": "maintenance",
+    "texte": "## 5. Essais\n\nRéaliser l'essai de freinage statique selon PR-MAINT-0460 et comparer la pression affichée à celle du manomètre de contrôle. Le résultat de l'essai est consigné dans la GMAO avant toute remise en service.",
+    "section": "5. Essais",
+    "id": "PR-MAINT-0423-v1-s5",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0423",
+    "droits": "maintenance",
+    "section": "6. Fin d'intervention",
+    "texte": "## 6. Fin d'intervention\n\nLe technicien consigne dans le rapport d'intervention la référence et le numéro de lot du capteur posé. Le capteur déposé est étiqueté et renvoyé au magasin pour expertise.",
+    "id": "PR-MAINT-0423-v1-s6",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0430",
+    "droits": "maintenance",
+    "texte": "# PR-MAINT-0430 · Graissage des boîtes d'essieu\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la maintenance du matériel roulant |\n| Version | 2 |\n| Date d'application | 3 février 2025 |\n| Remplace | PR-MAINT-0430 version 1 du 4 avril 2023 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "PR-MAINT-0430-v2-s0",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0430",
+    "droits": "maintenance",
+    "texte": "## 1. Objet\n\nCette procédure décrit l'appoint de graisse des roulements des boîtes d'essieu.",
+    "section": "1. Objet",
+    "id": "PR-MAINT-0430-v2-s1",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0430",
+    "droits": "maintenance",
+    "section": "2. Domaine d'application",
+    "texte": "## 2. Domaine d'application\n\nElle s'applique aux huit boîtes d'essieu de chaque rame, tous les 100 000 kilomètres, lors de la visite de niveau 2 qui suit cette échéance.",
+    "id": "PR-MAINT-0430-v2-s2",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0430",
+    "droits": "maintenance",
+    "texte": "## 3. Sécurité\n\nAvant toute intervention, le technicien applique les cinq points de sécurité de la procédure PR-MAINT-0412 : rame sur une voie équipée d'une fosse, rame consignée avec cadenas personnel, absence de tension vérifiée sur la caténaire, cales posées, ordre de travail ouvert dans la GMAO.",
+    "section": "3. Sécurité",
+    "id": "PR-MAINT-0430-v2-s3",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0430",
+    "droits": "maintenance",
+    "section": "4. Produit et quantités",
+    "texte": "## 4. Produit et quantités\n\n- Graisse au lithium de grade NLGI 2, référence magasin GR-L2\n- 120 grammes par boîte d'essieu, injectés au graisseur manuel\n- Ne jamais mélanger deux graisses de références différentes",
+    "id": "PR-MAINT-0430-v2-s4",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0430",
+    "droits": "maintenance",
+    "section": "5. Mode opératoire",
+    "texte": "## 5. Mode opératoire\n\n1. Nettoyer le graisseur de la boîte d'essieu.\n2. Injecter la graisse lentement, en faisant tourner l'essieu d'un quart de tour toutes les 30 grammes.\n3. Essuyer l'excédent rejeté par le joint.\n4. Noter dans la GMAO la quantité injectée, boîte par boîte.",
+    "id": "PR-MAINT-0430-v2-s5",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0430",
+    "droits": "maintenance",
+    "texte": "## 6. Anomalies\n\nUne graisse noircie, une odeur de brûlé ou un rejet de graisse important signalent un roulement endommagé : la rame est immobilisée et le responsable de la maintenance informé.",
+    "section": "6. Anomalies",
+    "id": "PR-MAINT-0430-v2-s6",
+    "version": 2,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0440",
+    "droits": "maintenance",
+    "texte": "# PR-MAINT-0440 · Contrôle du pantographe et des bandes de frottement\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la maintenance du matériel roulant |\n| Version | 1 |\n| Date d'application | 18 mars 2024 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "PR-MAINT-0440-v1-s0",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0440",
+    "droits": "maintenance",
+    "texte": "## 1. Objet\n\nCette procédure décrit le contrôle du pantographe, qui capte le courant sur la caténaire, et l'usure de ses bandes de frottement en carbone.",
+    "section": "1. Objet",
+    "id": "PR-MAINT-0440-v1-s1",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0440",
+    "droits": "maintenance",
+    "section": "2. Domaine d'application",
+    "texte": "## 2. Domaine d'application\n\nElle s'applique à toutes les rames de la flotte régionale lors de chaque visite de niveau 1.",
+    "id": "PR-MAINT-0440-v1-s2",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0440",
+    "droits": "maintenance",
+    "texte": "## 3. Sécurité\n\nLe pantographe est abaissé et verrouillé, la rame est consignée et l'absence de tension sur la caténaire est vérifiée. L'accès à la toiture se fait uniquement par la passerelle de l'atelier, harnais attaché.",
+    "section": "3. Sécurité",
+    "id": "PR-MAINT-0440-v1-s3",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0440",
+    "droits": "maintenance",
+    "texte": "## 4. Critères\n\n| Constat | Seuil | Décision |\n|---|---|---|\n| Épaisseur de carbone des bandes | 6 mm ou plus | Maintien en service |\n| Épaisseur de carbone des bandes | Moins de 6 mm | Remplacement des deux bandes |\n| Bande fendue ou éclatée | Toute fissure traversante | Remplacement immédiat |\n| Force de contact statique | Hors de 70 à 90 N | Réglage du ressort de montée |",
+    "section": "4. Critères",
+    "id": "PR-MAINT-0440-v1-s4",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0440",
+    "droits": "maintenance",
+    "section": "5. Fin d'intervention",
+    "texte": "## 5. Fin d'intervention\n\nLe technicien consigne les épaisseurs mesurées et les bandes remplacées dans le rapport d'intervention.",
+    "id": "PR-MAINT-0440-v1-s5",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0450",
+    "droits": "maintenance",
+    "texte": "# PR-MAINT-0450 · Contrôle des portes d'accès voyageurs\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la maintenance du matériel roulant |\n| Version | 1 |\n| Date d'application | 18 mars 2024 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "PR-MAINT-0450-v1-s0",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0450",
+    "droits": "maintenance",
+    "texte": "## 1. Objet\n\nCette procédure décrit le contrôle des huit portes d'accès voyageurs de chaque rame : fermeture, détection d'obstacle, joints et signal sonore.",
+    "section": "1. Objet",
+    "id": "PR-MAINT-0450-v1-s1",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0450",
+    "droits": "maintenance",
+    "section": "2. Domaine d'application",
+    "texte": "## 2. Domaine d'application\n\nElle s'applique à toutes les rames de la flotte régionale lors de chaque visite de niveau 1, et après toute réclamation d'un conducteur sur une porte.",
+    "id": "PR-MAINT-0450-v1-s2",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0450",
+    "droits": "maintenance",
+    "texte": "## 3. Contrôles\n\n| Contrôle | Valeur attendue |\n|---|---|\n| Durée de fermeture | De 3 à 4 secondes |\n| Détection d'obstacle | Réouverture sur une cale de 30 mm |\n| Signal sonore avant fermeture | Audible, au moins 2 secondes |\n| Joints de porte | Ni déchirure, ni décollement |",
+    "section": "3. Contrôles",
+    "id": "PR-MAINT-0450-v1-s3",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0450",
+    "droits": "maintenance",
+    "texte": "## 4. Anomalies\n\nUne porte hors tolérance est condamnée et signalée par l'étiquette rouge « porte hors service » jusqu'à sa réparation. Une rame ne circule pas avec plus d'une porte condamnée par face.",
+    "section": "4. Anomalies",
+    "id": "PR-MAINT-0450-v1-s4",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0460",
+    "droits": "maintenance",
+    "texte": "# PR-MAINT-0460 · Essai de freinage statique\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la maintenance du matériel roulant |\n| Version | 1 |\n| Date d'application | 5 octobre 2023 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "PR-MAINT-0460-v1-s0",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0460",
+    "droits": "maintenance",
+    "texte": "## 1. Objet\n\nCette procédure décrit l'essai de freinage réalisé à l'arrêt, en atelier, après toute intervention sur le système de freinage.",
+    "section": "1. Objet",
+    "id": "PR-MAINT-0460-v1-s1",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0460",
+    "droits": "maintenance",
+    "section": "2. Domaine d'application",
+    "texte": "## 2. Domaine d'application\n\nL'essai est obligatoire après le remplacement d'un disque, d'une garniture, d'un capteur de pression ou d'un capteur de vitesse, et après toute intervention sur la conduite de frein.",
+    "id": "PR-MAINT-0460-v1-s2",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0460",
+    "droits": "maintenance",
+    "section": "3. Mode opératoire",
+    "texte": "## 3. Mode opératoire\n\n1. Charger la conduite générale à 5 bar et attendre la stabilisation.\n2. Commander un freinage de service à fond : la pression dans chaque cylindre de frein doit atteindre 3,8 bar, à 0,2 bar près, en moins de 4 secondes.\n3. Commander un freinage d'urgence : la pression doit atteindre 4,5 bar en moins de 3 secondes.\n4. Desserrer : la pression doit retomber sous 0,4 bar en moins de 10 secondes.",
+    "id": "PR-MAINT-0460-v1-s3",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0460",
+    "droits": "maintenance",
+    "texte": "## 4. Résultat\n\nL'essai est réussi si les quatre valeurs sont respectées sur chaque bogie. Le résultat et les pressions relevées sont consignés dans la GMAO. Un essai raté interdit la remise en service.",
+    "section": "4. Résultat",
+    "id": "PR-MAINT-0460-v1-s4",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0470",
+    "droits": "maintenance",
+    "texte": "# PR-MAINT-0470 · Entretien de la climatisation de la salle voyageurs\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la maintenance du matériel roulant |\n| Version | 1 |\n| Date d'application | 2 mai 2024 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "PR-MAINT-0470-v1-s0",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0470",
+    "droits": "maintenance",
+    "texte": "## 1. Objet\n\nCette procédure décrit l'entretien courant des deux groupes de climatisation de chaque rame : filtres, condenseur et consigne de température.",
+    "section": "1. Objet",
+    "id": "PR-MAINT-0470-v1-s1",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0470",
+    "droits": "maintenance",
+    "section": "2. Domaine d'application",
+    "texte": "## 2. Domaine d'application\n\nLe remplacement des filtres a lieu tous les trois mois. Le nettoyage du condenseur a lieu chaque année, avant l'été.",
+    "id": "PR-MAINT-0470-v1-s2",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0470",
+    "droits": "maintenance",
+    "section": "3. Opérations",
+    "texte": "## 3. Opérations\n\n1. Remplacer les filtres à air de la salle voyageurs (référence FI-470) ; dater l'étiquette du filtre neuf.\n2. Nettoyer le condenseur à l'air comprimé, de l'intérieur vers l'extérieur.\n3. Vérifier la consigne de température : 22 °C en été, 20 °C en hiver.\n4. Contrôler l'écoulement des condensats.",
+    "id": "PR-MAINT-0470-v1-s3",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "PR-MAINT-0470",
+    "droits": "maintenance",
+    "texte": "## 4. Anomalies\n\nUne température de salle supérieure de plus de 4 °C à la consigne après 30 minutes de fonctionnement est signalée dans la GMAO.",
+    "section": "4. Anomalies",
+    "id": "PR-MAINT-0470-v1-s4",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "REX-2025-07",
+    "droits": "maintenance",
+    "texte": "# REX-2025-07 · Fissures de disques après des freinages d'urgence répétés\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la maintenance du matériel roulant |\n| Version | 1 |\n| Date | 12 septembre 2025 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "REX-2025-07-v1-s0",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "REX-2025-07",
+    "droits": "maintenance",
+    "texte": "## Faits\n\nEn juin 2025, la rame 9 a subi trois freinages d'urgence en deux jours, sur une ligne où des animaux traversent souvent la voie. À la visite suivante, une fissure radiale de 23 mm a été mesurée sur un disque de l'essieu 2. La rame a été immobilisée, conformément à la procédure PR-MAINT-0412, et le disque remplacé.",
+    "section": "Faits",
+    "id": "REX-2025-07-v1-s1",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "REX-2025-07",
+    "droits": "maintenance",
+    "texte": "## Analyse\n\nUn freinage d'urgence échauffe fortement les disques. Plusieurs freinages rapprochés, sans refroidissement complet, favorisent l'apparition de fissures radiales. Le contrôle des disques n'était prévu qu'à la visite de niveau 2, parfois plusieurs semaines après.",
+    "section": "Analyse",
+    "id": "REX-2025-07-v1-s2",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "REX-2025-07",
+    "droits": "maintenance",
+    "texte": "## Enseignements\n\n- Contrôler les disques après tout freinage d'urgence signalé : à intégrer à la prochaine version de PR-MAINT-0412.\n- Retirer du service une rame qui a subi deux freinages d'urgence en moins de 24 heures : objet d'une note de sécurité.\n- Former les régulateurs à signaler chaque freinage d'urgence à l'atelier.",
+    "section": "Enseignements",
+    "id": "REX-2025-07-v1-s3",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "REX-2026-02",
+    "droits": "maintenance",
+    "texte": "# REX-2026-02 · Jeu des capteurs de vitesse CV-2210\n\n| Champ | Valeur |\n|---|---|\n| Émetteur | Direction de la maintenance du matériel roulant |\n| Version | 1 |\n| Date | 28 octobre 2026 |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "REX-2026-02-v1-s0",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "REX-2026-02",
+    "droits": "maintenance",
+    "texte": "## Faits\n\nEn septembre et octobre 2026, les conducteurs des rames 4 et 15 ont signalé des défauts répétés de l'antienrayage par temps de pluie. Au dépôt, les techniciens ont constaté un jeu des capteurs de vitesse CV-2210 sur leur support : le capteur bougeait à la main.",
+    "section": "Faits",
+    "id": "REX-2026-02-v1-s1",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "REX-2026-02",
+    "droits": "maintenance",
+    "texte": "## Analyse\n\nLes capteurs en cause appartiennent tous au même lot de fabrication. Le jeu fait varier l'entrefer entre le capteur et la roue phonique : le signal de vitesse devient irrégulier, et l'antienrayage interprète ces variations comme un patinage. Les capteurs déposés ont été renvoyés au fournisseur pour expertise.",
+    "section": "Analyse",
+    "id": "REX-2026-02-v1-s2",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "REX-2026-02",
+    "droits": "maintenance",
+    "texte": "## Enseignements\n\n- Les capteurs CV-2210 des rames 4 et 15 qui présentaient un jeu ont été remplacés selon la procédure PR-MAINT-0421.\n- Un contrôle du jeu des capteurs est demandé sur les autres rames équipées du même lot : la direction de la sécurité ferroviaire a été saisie.\n- Ajouter le contrôle du jeu des supports de capteurs à l'inspection des bogies.",
+    "section": "Enseignements",
+    "id": "REX-2026-02-v1-s3",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "RI-2026-0871",
+    "droits": "maintenance",
+    "texte": "# Rapport d'intervention RI-2026-0871\n\n| Champ | Valeur |\n|---|---|\n| Rame | 12 |\n| Ordre de travail | OT-2026-0871 |\n| Date | 14 novembre 2026 |\n| Type | Visite de niveau 2 |\n| Procédures appliquées | PR-MAINT-0412 version 3 ; PR-MAINT-0388 version 1 |\n| Technicien | K. Benali |\n| Chef d'équipe | L. Moreau |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "RI-2026-0871-v1-s0",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "RI-2026-0871",
+    "droits": "maintenance",
+    "section": "Opérations réalisées",
+    "texte": "## Opérations réalisées\n\n- Contrôle des disques de frein selon PR-MAINT-0412 : 8 disques mesurés, épaisseur minimale relevée 19,4 mm (essieu 3, côté droit). Aucune fissure radiale. Faïençage léger sur l'essieu 2, photo jointe.\n- Contrôle des garnitures de frein : conformes.\n- Graissage des boîtes d'essieu : réalisé.",
+    "id": "RI-2026-0871-v1-s1",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "RI-2026-0871",
+    "droits": "maintenance",
+    "section": "Opérations non réalisées",
+    "texte": "## Opérations non réalisées\n\n- Inspection du bogie 2 selon PR-MAINT-0388 : non réalisée. Le capteur de vitesse CV-2210 de l'essieu 4 est à remplacer et la pièce n'est pas en stock. Commande passée le 14 novembre 2026, livraison annoncée le 21 novembre 2026.",
+    "id": "RI-2026-0871-v1-s2",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "RI-2026-0871",
+    "droits": "maintenance",
+    "texte": "## Observations\n\nJeu anormal constaté au démontage du capteur de vitesse de l'essieu 4. Le remplacement du capteur doit précéder l'inspection du bogie.",
+    "section": "Observations",
+    "id": "RI-2026-0871-v1-s3",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "RI-2026-0871",
+    "droits": "maintenance",
+    "texte": "## Décision\n\nRame 12 immobilisée à l'atelier. Remise en service subordonnée au remplacement du capteur CV-2210 et à l'inspection du bogie 2. Ordre de travail OT-2026-0871 maintenu ouvert.",
+    "section": "Décision",
+    "id": "RI-2026-0871-v1-s4",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "RI-2026-0874",
+    "droits": "maintenance",
+    "texte": "# Rapport d'intervention RI-2026-0874\n\n| Champ | Valeur |\n|---|---|\n| Rame | 27 |\n| Ordre de travail | OT-2026-0874 |\n| Date | 18 novembre 2026 |\n| Type | Contrôle après freinage d'urgence |\n| Procédures appliquées | PR-MAINT-0412 version 3 |\n| Technicien | S. Garnier |\n| Chef d'équipe | L. Moreau |\n| Statut du document | Document fictif, créé pour la formation Architecte IA générative |",
+    "section": "En-tête",
+    "id": "RI-2026-0874-v1-s0",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "RI-2026-0874",
+    "droits": "maintenance",
+    "section": "Opérations réalisées",
+    "texte": "## Opérations réalisées\n\n- Contrôle des disques de frein selon PR-MAINT-0412, à la suite d'un freinage d'urgence signalé par le conducteur le 17 novembre 2026 : 8 disques mesurés, épaisseur minimale relevée 20,1 mm (essieu 1, côté gauche). Aucune fissure radiale. Aucune trace de surchauffe.\n- Contrôle des garnitures de frein : conformes.",
+    "id": "RI-2026-0874-v1-s1",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "RI-2026-0874",
+    "droits": "maintenance",
+    "section": "Opérations non réalisées",
+    "texte": "## Opérations non réalisées\n\nAucune.",
+    "id": "RI-2026-0874-v1-s2",
+    "version": 1,
+    "statut": "en vigueur"
+   },
+   {
+    "reference": "RI-2026-0874",
+    "droits": "maintenance",
+    "texte": "## Décision\n\nRame remise en service le 18 novembre 2026 après validation du chef d'équipe. Ordre de travail OT-2026-0874 clôturé.",
+    "section": "Décision",
+    "id": "RI-2026-0874-v1-s3",
+    "version": 1,
+    "statut": "en vigueur"
+   }
+  ]
+ },
+ "relations": [
+  {
+   "type": "A_POUR_OT",
+   "de": [
+    "Rame",
+    "numero"
+   ],
+   "vers": [
+    "OrdreTravail",
+    "id"
+   ],
+   "lignes": [
+    {
+     "a": 11,
+     "b": "OT-2025-0118",
+     "p": {}
+    },
+    {
+     "a": 12,
+     "b": "OT-2026-0175",
+     "p": {}
+    },
+    {
+     "a": 12,
+     "b": "OT-2026-0871",
+     "p": {}
+    },
+    {
+     "a": 15,
+     "b": "OT-2026-0301",
+     "p": {}
+    },
+    {
+     "a": 15,
+     "b": "OT-2026-0802",
+     "p": {}
+    },
+    {
+     "a": 16,
+     "b": "OT-2025-0240",
+     "p": {}
+    },
+    {
+     "a": 16,
+     "b": "OT-2026-0879",
+     "p": {}
+    },
+    {
+     "a": 2,
+     "b": "OT-2024-0611",
+     "p": {}
+    },
+    {
+     "a": 3,
+     "b": "OT-2026-0855",
+     "p": {}
+    },
+    {
+     "a": 4,
+     "b": "OT-2026-0042",
+     "p": {}
+    },
+    {
+     "a": 4,
+     "b": "OT-2026-0790",
+     "p": {}
+    },
+    {
+     "a": 7,
+     "b": "OT-2024-0702",
+     "p": {}
+    },
+    {
+     "a": 7,
+     "b": "OT-2026-0874",
+     "p": {}
+    },
+    {
+     "a": 9,
+     "b": "OT-2025-0533",
+     "p": {}
+    },
+    {
+     "a": 9,
+     "b": "OT-2026-0108",
+     "p": {}
+    },
+    {
+     "a": 9,
+     "b": "OT-2026-0866",
+     "p": {}
+    }
+   ]
+  },
+  {
+   "type": "CITE",
+   "de": [
+    "Extrait",
+    "id"
+   ],
+   "vers": [
+    "Document",
+    "id"
+   ],
+   "lignes": [
+    {
+     "a": "NS-2025-31-v1-s1",
+     "b": "REX-2025-07 v1",
+     "p": {}
+    },
+    {
+     "a": "NS-2025-31-v1-s2",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0388-v1-s4",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0415-v2-s2",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0415-v2-s3",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0415-v2-s6",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0415-v2-s6",
+     "b": "PR-MAINT-0460 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0421-v1-s3",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0422-v1-s3",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0423-v1-s3",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0423-v1-s5",
+     "b": "PR-MAINT-0460 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0430-v2-s3",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "REX-2025-07-v1-s1",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "REX-2025-07-v1-s3",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "REX-2026-02-v1-s3",
+     "b": "PR-MAINT-0421 v1",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0871-v1-s0",
+     "b": "PR-MAINT-0388 v1",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0871-v1-s0",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0871-v1-s1",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0871-v1-s2",
+     "b": "PR-MAINT-0388 v1",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0874-v1-s0",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0874-v1-s1",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    }
+   ]
+  },
+  {
+   "type": "CITE",
+   "de": [
+    "Extrait",
+    "id"
+   ],
+   "vers": [
+    "Lot",
+    "id"
+   ],
+   "lignes": [
+    {
+     "a": "NS-2026-14-v1-s1",
+     "b": "2025-11",
+     "p": {}
+    },
+    {
+     "a": "NS-2026-14-v1-s2",
+     "b": "2025-11",
+     "p": {}
+    },
+    {
+     "a": "NS-2026-14-v1-s3",
+     "b": "2025-11",
+     "p": {}
+    },
+    {
+     "a": "NS-2026-14-v1-s3",
+     "b": "2026-03",
+     "p": {}
+    },
+    {
+     "a": "NS-2026-14-v1-s4",
+     "b": "2025-11",
+     "p": {}
+    }
+   ]
+  },
+  {
+   "type": "CITE",
+   "de": [
+    "Extrait",
+    "id"
+   ],
+   "vers": [
+    "OrdreTravail",
+    "id"
+   ],
+   "lignes": [
+    {
+     "a": "RI-2026-0871-v1-s0",
+     "b": "OT-2026-0871",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0871-v1-s4",
+     "b": "OT-2026-0871",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0874-v1-s0",
+     "b": "OT-2026-0874",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0874-v1-s3",
+     "b": "OT-2026-0874",
+     "p": {}
+    }
+   ]
+  },
+  {
+   "type": "CITE",
+   "de": [
+    "Extrait",
+    "id"
+   ],
+   "vers": [
+    "Rame",
+    "numero"
+   ],
+   "lignes": [
+    {
+     "a": "FICHE-FLOTTE-v3-s2",
+     "b": 4,
+     "p": {}
+    },
+    {
+     "a": "REX-2025-07-v1-s1",
+     "b": 9,
+     "p": {}
+    },
+    {
+     "a": "REX-2026-02-v1-s1",
+     "b": 15,
+     "p": {}
+    },
+    {
+     "a": "REX-2026-02-v1-s1",
+     "b": 4,
+     "p": {}
+    },
+    {
+     "a": "REX-2026-02-v1-s3",
+     "b": 15,
+     "p": {}
+    },
+    {
+     "a": "REX-2026-02-v1-s3",
+     "b": 4,
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0871-v1-s0",
+     "b": 12,
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0871-v1-s4",
+     "b": 12,
+     "p": {}
+    }
+   ]
+  },
+  {
+   "type": "DOCUMENTE_PAR",
+   "de": [
+    "OrdreTravail",
+    "id"
+   ],
+   "vers": [
+    "Document",
+    "id"
+   ],
+   "lignes": [
+    {
+     "a": "OT-2026-0871",
+     "b": "RI-2026-0871 v1",
+     "p": {}
+    },
+    {
+     "a": "OT-2026-0874",
+     "b": "RI-2026-0874 v1",
+     "p": {}
+    }
+   ]
+  },
+  {
+   "type": "DU_LOT",
+   "de": [
+    "Capteur",
+    "numero_serie"
+   ],
+   "vers": [
+    "Lot",
+    "id"
+   ],
+   "lignes": [
+    {
+     "a": "S-1411-001",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-002",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-003",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-004",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-005",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-006",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-007",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-008",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-009",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-010",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-011",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-012",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-013",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-014",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-015",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-016",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-017",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-018",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-019",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1411-020",
+     "b": "2014-11",
+     "p": {}
+    },
+    {
+     "a": "S-1510-001",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-002",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-003",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-004",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-005",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-006",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-007",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-008",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-009",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-010",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-011",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-012",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-013",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-014",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-015",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-016",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-017",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-018",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-019",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1510-020",
+     "b": "2015-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-001",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-002",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-003",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-004",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-005",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-006",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-007",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-008",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-009",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-010",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-011",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-012",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-013",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-014",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-015",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-016",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-017",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-018",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-1610-019",
+     "b": "2016-10",
+     "p": {}
+    },
+    {
+     "a": "S-2406-001",
+     "b": "2024-06",
+     "p": {}
+    },
+    {
+     "a": "S-2406-002",
+     "b": "2024-06",
+     "p": {}
+    },
+    {
+     "a": "S-2406-003",
+     "b": "2024-06",
+     "p": {}
+    },
+    {
+     "a": "S-2406-004",
+     "b": "2024-06",
+     "p": {}
+    },
+    {
+     "a": "S-2511-001",
+     "b": "2025-11",
+     "p": {}
+    },
+    {
+     "a": "S-2511-002",
+     "b": "2025-11",
+     "p": {}
+    },
+    {
+     "a": "S-2511-003",
+     "b": "2025-11",
+     "p": {}
+    },
+    {
+     "a": "S-2511-004",
+     "b": "2025-11",
+     "p": {}
+    },
+    {
+     "a": "S-2511-005",
+     "b": "2025-11",
+     "p": {}
+    },
+    {
+     "a": "S-2511-006",
+     "b": "2025-11",
+     "p": {}
+    },
+    {
+     "a": "S-2603-001",
+     "b": "2026-03",
+     "p": {}
+    },
+    {
+     "a": "S-2603-002",
+     "b": "2026-03",
+     "p": {}
+    },
+    {
+     "a": "S-2603-003",
+     "b": "2026-03",
+     "p": {}
+    }
+   ]
+  },
+  {
+   "type": "PARTIE_DE",
+   "de": [
+    "Extrait",
+    "id"
+   ],
+   "vers": [
+    "Document",
+    "id"
+   ],
+   "lignes": [
+    {
+     "a": "FICHE-FLOTTE-v3-s0",
+     "b": "FICHE-FLOTTE v3",
+     "p": {}
+    },
+    {
+     "a": "FICHE-FLOTTE-v3-s1",
+     "b": "FICHE-FLOTTE v3",
+     "p": {}
+    },
+    {
+     "a": "FICHE-FLOTTE-v3-s2",
+     "b": "FICHE-FLOTTE v3",
+     "p": {}
+    },
+    {
+     "a": "FICHE-FLOTTE-v3-s3",
+     "b": "FICHE-FLOTTE v3",
+     "p": {}
+    },
+    {
+     "a": "FICHE-FLOTTE-v3-s4",
+     "b": "FICHE-FLOTTE v3",
+     "p": {}
+    },
+    {
+     "a": "GUIDE-ATELIER-v2-s0",
+     "b": "GUIDE-ATELIER v2",
+     "p": {}
+    },
+    {
+     "a": "GUIDE-ATELIER-v2-s1",
+     "b": "GUIDE-ATELIER v2",
+     "p": {}
+    },
+    {
+     "a": "GUIDE-ATELIER-v2-s2",
+     "b": "GUIDE-ATELIER v2",
+     "p": {}
+    },
+    {
+     "a": "GUIDE-ATELIER-v2-s3",
+     "b": "GUIDE-ATELIER v2",
+     "p": {}
+    },
+    {
+     "a": "NS-2025-31-v1-s0",
+     "b": "NS-2025-31 v1",
+     "p": {}
+    },
+    {
+     "a": "NS-2025-31-v1-s1",
+     "b": "NS-2025-31 v1",
+     "p": {}
+    },
+    {
+     "a": "NS-2025-31-v1-s2",
+     "b": "NS-2025-31 v1",
+     "p": {}
+    },
+    {
+     "a": "NS-2025-31-v1-s3",
+     "b": "NS-2025-31 v1",
+     "p": {}
+    },
+    {
+     "a": "NS-2026-14-v1-s0",
+     "b": "NS-2026-14 v1",
+     "p": {}
+    },
+    {
+     "a": "NS-2026-14-v1-s1",
+     "b": "NS-2026-14 v1",
+     "p": {}
+    },
+    {
+     "a": "NS-2026-14-v1-s2",
+     "b": "NS-2026-14 v1",
+     "p": {}
+    },
+    {
+     "a": "NS-2026-14-v1-s3",
+     "b": "NS-2026-14 v1",
+     "p": {}
+    },
+    {
+     "a": "NS-2026-14-v1-s4",
+     "b": "NS-2026-14 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0388-v1-s0",
+     "b": "PR-MAINT-0388 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0388-v1-s1",
+     "b": "PR-MAINT-0388 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0388-v1-s2",
+     "b": "PR-MAINT-0388 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0388-v1-s3",
+     "b": "PR-MAINT-0388 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0388-v1-s4",
+     "b": "PR-MAINT-0388 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0388-v1-s5",
+     "b": "PR-MAINT-0388 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0388-v1-s6",
+     "b": "PR-MAINT-0388 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v2-s0",
+     "b": "PR-MAINT-0412 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v2-s1",
+     "b": "PR-MAINT-0412 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v2-s2",
+     "b": "PR-MAINT-0412 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v2-s3",
+     "b": "PR-MAINT-0412 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v2-s4",
+     "b": "PR-MAINT-0412 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v2-s5",
+     "b": "PR-MAINT-0412 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v2-s6",
+     "b": "PR-MAINT-0412 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v2-s7",
+     "b": "PR-MAINT-0412 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v2-s8",
+     "b": "PR-MAINT-0412 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v3-s0",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v3-s1",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v3-s2",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v3-s3",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v3-s4",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v3-s5",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v3-s6",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v3-s7",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0412-v3-s8",
+     "b": "PR-MAINT-0412 v3",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0415-v2-s0",
+     "b": "PR-MAINT-0415 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0415-v2-s1",
+     "b": "PR-MAINT-0415 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0415-v2-s2",
+     "b": "PR-MAINT-0415 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0415-v2-s3",
+     "b": "PR-MAINT-0415 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0415-v2-s4",
+     "b": "PR-MAINT-0415 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0415-v2-s5",
+     "b": "PR-MAINT-0415 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0415-v2-s6",
+     "b": "PR-MAINT-0415 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0415-v2-s7",
+     "b": "PR-MAINT-0415 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0421-v1-s0",
+     "b": "PR-MAINT-0421 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0421-v1-s1",
+     "b": "PR-MAINT-0421 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0421-v1-s2",
+     "b": "PR-MAINT-0421 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0421-v1-s3",
+     "b": "PR-MAINT-0421 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0421-v1-s4",
+     "b": "PR-MAINT-0421 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0421-v1-s5",
+     "b": "PR-MAINT-0421 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0421-v1-s6",
+     "b": "PR-MAINT-0421 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0422-v1-s0",
+     "b": "PR-MAINT-0422 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0422-v1-s1",
+     "b": "PR-MAINT-0422 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0422-v1-s2",
+     "b": "PR-MAINT-0422 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0422-v1-s3",
+     "b": "PR-MAINT-0422 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0422-v1-s4",
+     "b": "PR-MAINT-0422 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0422-v1-s5",
+     "b": "PR-MAINT-0422 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0422-v1-s6",
+     "b": "PR-MAINT-0422 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0423-v1-s0",
+     "b": "PR-MAINT-0423 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0423-v1-s1",
+     "b": "PR-MAINT-0423 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0423-v1-s2",
+     "b": "PR-MAINT-0423 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0423-v1-s3",
+     "b": "PR-MAINT-0423 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0423-v1-s4",
+     "b": "PR-MAINT-0423 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0423-v1-s5",
+     "b": "PR-MAINT-0423 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0423-v1-s6",
+     "b": "PR-MAINT-0423 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0430-v2-s0",
+     "b": "PR-MAINT-0430 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0430-v2-s1",
+     "b": "PR-MAINT-0430 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0430-v2-s2",
+     "b": "PR-MAINT-0430 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0430-v2-s3",
+     "b": "PR-MAINT-0430 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0430-v2-s4",
+     "b": "PR-MAINT-0430 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0430-v2-s5",
+     "b": "PR-MAINT-0430 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0430-v2-s6",
+     "b": "PR-MAINT-0430 v2",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0440-v1-s0",
+     "b": "PR-MAINT-0440 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0440-v1-s1",
+     "b": "PR-MAINT-0440 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0440-v1-s2",
+     "b": "PR-MAINT-0440 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0440-v1-s3",
+     "b": "PR-MAINT-0440 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0440-v1-s4",
+     "b": "PR-MAINT-0440 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0440-v1-s5",
+     "b": "PR-MAINT-0440 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0450-v1-s0",
+     "b": "PR-MAINT-0450 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0450-v1-s1",
+     "b": "PR-MAINT-0450 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0450-v1-s2",
+     "b": "PR-MAINT-0450 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0450-v1-s3",
+     "b": "PR-MAINT-0450 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0450-v1-s4",
+     "b": "PR-MAINT-0450 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0460-v1-s0",
+     "b": "PR-MAINT-0460 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0460-v1-s1",
+     "b": "PR-MAINT-0460 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0460-v1-s2",
+     "b": "PR-MAINT-0460 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0460-v1-s3",
+     "b": "PR-MAINT-0460 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0460-v1-s4",
+     "b": "PR-MAINT-0460 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0470-v1-s0",
+     "b": "PR-MAINT-0470 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0470-v1-s1",
+     "b": "PR-MAINT-0470 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0470-v1-s2",
+     "b": "PR-MAINT-0470 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0470-v1-s3",
+     "b": "PR-MAINT-0470 v1",
+     "p": {}
+    },
+    {
+     "a": "PR-MAINT-0470-v1-s4",
+     "b": "PR-MAINT-0470 v1",
+     "p": {}
+    },
+    {
+     "a": "REX-2025-07-v1-s0",
+     "b": "REX-2025-07 v1",
+     "p": {}
+    },
+    {
+     "a": "REX-2025-07-v1-s1",
+     "b": "REX-2025-07 v1",
+     "p": {}
+    },
+    {
+     "a": "REX-2025-07-v1-s2",
+     "b": "REX-2025-07 v1",
+     "p": {}
+    },
+    {
+     "a": "REX-2025-07-v1-s3",
+     "b": "REX-2025-07 v1",
+     "p": {}
+    },
+    {
+     "a": "REX-2026-02-v1-s0",
+     "b": "REX-2026-02 v1",
+     "p": {}
+    },
+    {
+     "a": "REX-2026-02-v1-s1",
+     "b": "REX-2026-02 v1",
+     "p": {}
+    },
+    {
+     "a": "REX-2026-02-v1-s2",
+     "b": "REX-2026-02 v1",
+     "p": {}
+    },
+    {
+     "a": "REX-2026-02-v1-s3",
+     "b": "REX-2026-02 v1",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0871-v1-s0",
+     "b": "RI-2026-0871 v1",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0871-v1-s1",
+     "b": "RI-2026-0871 v1",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0871-v1-s2",
+     "b": "RI-2026-0871 v1",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0871-v1-s3",
+     "b": "RI-2026-0871 v1",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0871-v1-s4",
+     "b": "RI-2026-0871 v1",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0874-v1-s0",
+     "b": "RI-2026-0874 v1",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0874-v1-s1",
+     "b": "RI-2026-0874 v1",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0874-v1-s2",
+     "b": "RI-2026-0874 v1",
+     "p": {}
+    },
+    {
+     "a": "RI-2026-0874-v1-s3",
+     "b": "RI-2026-0874 v1",
+     "p": {}
+    }
+   ]
+  },
+  {
+   "type": "PORTE",
+   "de": [
+    "Rame",
+    "numero"
+   ],
+   "vers": [
+    "Capteur",
+    "numero_serie"
+   ],
+   "lignes": [
+    {
+     "a": 1,
+     "b": "S-1411-001",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 1,
+     "b": "S-1411-002",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 1,
+     "b": "S-1411-003",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 1,
+     "b": "S-1411-004",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 10,
+     "b": "S-1510-011",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 10,
+     "b": "S-1510-012",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 10,
+     "b": "S-1510-013",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 10,
+     "b": "S-1510-014",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 11,
+     "b": "S-1510-015",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 11,
+     "b": "S-1510-016",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 11,
+     "b": "S-1510-017",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 11,
+     "b": "S-2406-003",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 12,
+     "b": "S-1510-018",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 12,
+     "b": "S-1510-019",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 12,
+     "b": "S-1510-020",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 12,
+     "b": "S-2511-003",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 13,
+     "b": "S-1610-001",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 13,
+     "b": "S-1610-002",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 13,
+     "b": "S-1610-003",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 13,
+     "b": "S-1610-004",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 14,
+     "b": "S-1610-005",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 14,
+     "b": "S-1610-006",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 14,
+     "b": "S-1610-007",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 14,
+     "b": "S-1610-008",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 15,
+     "b": "S-2511-004",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 15,
+     "b": "S-2511-005",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 15,
+     "b": "S-2511-006",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 15,
+     "b": "S-2603-003",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 16,
+     "b": "S-1610-009",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 16,
+     "b": "S-1610-010",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 16,
+     "b": "S-1610-011",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 16,
+     "b": "S-2406-004",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 17,
+     "b": "S-1610-012",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 17,
+     "b": "S-1610-013",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 17,
+     "b": "S-1610-014",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 17,
+     "b": "S-1610-015",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 18,
+     "b": "S-1610-016",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 18,
+     "b": "S-1610-017",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 18,
+     "b": "S-1610-018",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 18,
+     "b": "S-1610-019",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 2,
+     "b": "S-1411-005",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 2,
+     "b": "S-1411-006",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 2,
+     "b": "S-1411-007",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 2,
+     "b": "S-2406-001",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 3,
+     "b": "S-1411-008",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 3,
+     "b": "S-1411-009",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 3,
+     "b": "S-1411-010",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 3,
+     "b": "S-1411-011",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 4,
+     "b": "S-1411-012",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 4,
+     "b": "S-2511-001",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 4,
+     "b": "S-2511-002",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 4,
+     "b": "S-2603-001",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 5,
+     "b": "S-1411-013",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 5,
+     "b": "S-1411-014",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 5,
+     "b": "S-1411-015",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 5,
+     "b": "S-1411-016",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 6,
+     "b": "S-1411-017",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 6,
+     "b": "S-1411-018",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 6,
+     "b": "S-1411-019",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 6,
+     "b": "S-1411-020",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 7,
+     "b": "S-1510-001",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 7,
+     "b": "S-1510-002",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 7,
+     "b": "S-1510-003",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 7,
+     "b": "S-2406-002",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 8,
+     "b": "S-1510-004",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 8,
+     "b": "S-1510-005",
+     "p": {
+      "essieu": 2
+     }
+    },
+    {
+     "a": 8,
+     "b": "S-1510-006",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 8,
+     "b": "S-1510-007",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 9,
+     "b": "S-1510-008",
+     "p": {
+      "essieu": 1
+     }
+    },
+    {
+     "a": 9,
+     "b": "S-1510-009",
+     "p": {
+      "essieu": 3
+     }
+    },
+    {
+     "a": 9,
+     "b": "S-1510-010",
+     "p": {
+      "essieu": 4
+     }
+    },
+    {
+     "a": 9,
+     "b": "S-2603-002",
+     "p": {
+      "essieu": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "VISE",
+   "de": [
+    "Document",
+    "id"
+   ],
+   "vers": [
+    "Lot",
+    "id"
+   ],
+   "lignes": [
+    {
+     "a": "NS-2026-14 v1",
+     "b": "2025-11",
+     "p": {}
+    }
+   ]
+  }
+ ]
+}

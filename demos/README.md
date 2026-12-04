@@ -32,7 +32,7 @@ Numéros de slide de `slides/IGAL_Jour3.pptx`.
 | 2. Suivre une question de bout en bout | S23 | 15 min | `j3/demo2-suivre-une-question/` |
 | 3. Le lot de nuit | S31 | 10 min | `j3/demo3-lot-de-nuit/` |
 
-Chaque dossier contient un README avec le déroulé, les commandes et ce qu'il faut faire observer.
+Chaque dossier contient un README avec le déroulé, les commandes et ce qu'il faut faire observer. Au jour 3, le README de chaque démo s'adresse au stagiaire : le problème posé, la démarche, puis chaque étape expliquée ; les consignes d'animation (répétition, plan B, points de vigilance) sont dans `formateur.md`, qui n'est pas distribué.
 
 ## Deux modes : rien ne doit dépendre du réseau en salle
 

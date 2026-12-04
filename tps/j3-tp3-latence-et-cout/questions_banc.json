@@ -1,0 +1,25 @@
+{
+  "description": "Vingt questions pour le banc : les huit questions de référence du jour 2, six reformulations, quatre doublons (deux exacts, deux à la casse ou à la ponctuation près) et Q8 posée par un technicien. Chacune avec le profil de l'utilisateur qui la pose.",
+  "questions": [
+    {"id": "B01", "profil": "technicien", "question": "Tous les combien de kilomètres a lieu la visite de niveau 2 ?"},
+    {"id": "B02", "profil": "technicien", "question": "J'ai mesuré une fissure radiale de 22 mm sur un disque de frein. Que dois-je faire ?"},
+    {"id": "B03", "profil": "technicien", "question": "Comment remplacer un capteur de vitesse CV-2210 ?"},
+    {"id": "B04", "profil": "technicien", "question": "Quelle est la couleur des sièges de la rame 4 ?"},
+    {"id": "B05", "profil": "technicien", "question": "Les plaquettes de frein sont usées : à partir de quelle épaisseur faut-il les changer ?"},
+    {"id": "B06", "profil": "technicien", "question": "Quel outillage faut-il pour contrôler les disques de frein ?"},
+    {"id": "B07", "profil": "technicien", "question": "Pourquoi l'inspection du bogie 2 de la rame 12 n'a-t-elle pas été faite ?"},
+    {"id": "B08", "profil": "securite", "question": "Quels capteurs sont acceptés pour remplacer un capteur de vitesse du lot 2025-11 ?"},
+    {"id": "B09", "profil": "technicien", "question": "Visite de niveau 2 : quel intervalle en kilomètres ?"},
+    {"id": "B10", "profil": "technicien", "question": "Quand faut-il changer les plaquettes de frein ?"},
+    {"id": "B11", "profil": "technicien", "question": "Quels outils pour mesurer l'épaisseur d'un disque de frein ?"},
+    {"id": "B12", "profil": "technicien", "question": "Que faire si un disque de frein présente une fissure de 25 mm ?"},
+    {"id": "B13", "profil": "technicien", "question": "Quel entrefer régler à la pose d'un capteur de vitesse ?"},
+    {"id": "B14", "profil": "securite", "question": "Un capteur du lot 2025-11 peut-il être reposé après contrôle ?"},
+    {"id": "B15", "profil": "technicien", "question": "Tous les combien de kilomètres a lieu la visite de niveau 2 ?"},
+    {"id": "B16", "profil": "technicien", "question": "Comment remplacer un capteur de vitesse CV-2210 ?"},
+    {"id": "B17", "profil": "technicien", "question": "tous les combien de kilomètres a lieu la visite de niveau 2"},
+    {"id": "B18", "profil": "technicien", "question": "Comment remplacer un capteur de vitesse  CV-2210?"},
+    {"id": "B19", "profil": "technicien", "question": "Pourquoi l'inspection du bogie 2 de la rame 12 n'a-t-elle pas été faite ?"},
+    {"id": "B20", "profil": "technicien", "question": "Quels capteurs sont acceptés pour remplacer un capteur de vitesse du lot 2025-11 ?"}
+  ]
+}

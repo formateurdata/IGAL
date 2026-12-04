@@ -1,0 +1,80 @@
+{
+  "realm": "atelier",
+  "displayName": "Exploitant ferroviaire (fictif) · atelier",
+  "enabled": true,
+  "accessTokenLifespan": 300,
+  "ssoSessionIdleTimeout": 3600,
+  "clients": [
+    {
+      "clientId": "assistant-maintenance",
+      "name": "Assistant de maintenance",
+      "enabled": true,
+      "publicClient": true,
+      "standardFlowEnabled": false,
+      "implicitFlowEnabled": false,
+      "directAccessGrantsEnabled": true,
+      "serviceAccountsEnabled": false,
+      "attributes": {
+        "oauth2.device.authorization.grant.enabled": "true"
+      },
+      "protocolMappers": [
+        {
+          "name": "audience assistant-maintenance",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-audience-mapper",
+          "consentRequired": false,
+          "config": {
+            "included.client.audience": "assistant-maintenance",
+            "access.token.claim": "true",
+            "id.token.claim": "false"
+          }
+        },
+        {
+          "name": "habilitations",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-usermodel-client-role-mapper",
+          "consentRequired": false,
+          "config": {
+            "usermodel.clientRoleMapping.clientId": "assistant-maintenance",
+            "claim.name": "habilitations",
+            "multivalued": "true",
+            "jsonType.label": "String",
+            "access.token.claim": "true",
+            "id.token.claim": "false",
+            "userinfo.token.claim": "false"
+          }
+        }
+      ]
+    }
+  ],
+  "roles": {
+    "client": {
+      "assistant-maintenance": [
+        {"name": "maintenance", "description": "Lire les documents de maintenance"},
+        {"name": "securite", "description": "Lire aussi les notes de sécurité (personnel habilité)"}
+      ]
+    }
+  },
+  "users": [
+    {
+      "username": "technicien.atelier2",
+      "enabled": true,
+      "firstName": "Technicien",
+      "lastName": "Atelier 2",
+      "email": "technicien.atelier2@exploitant.example",
+      "emailVerified": true,
+      "credentials": [{"type": "password", "value": "igal-demo", "temporary": false}],
+      "clientRoles": {"assistant-maintenance": ["maintenance"]}
+    },
+    {
+      "username": "chef.equipe.atelier2",
+      "enabled": true,
+      "firstName": "Chef d'équipe",
+      "lastName": "Atelier 2",
+      "email": "chef.equipe.atelier2@exploitant.example",
+      "emailVerified": true,
+      "credentials": [{"type": "password", "value": "igal-demo", "temporary": false}],
+      "clientRoles": {"assistant-maintenance": ["maintenance", "securite"]}
+    }
+  ]
+}

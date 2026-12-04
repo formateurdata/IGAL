@@ -1,0 +1,57 @@
+{
+  "description": "Cinq questions à plusieurs sauts, chacune avec son profil et ses faits attendus. Un fait est présent dans le contexte si tous ses fragments y figurent, ou tous ceux de l'une de ses variantes (ou). Les lignes [GMAO] du contexte s'écrivent : « Rame 12, essieu 4 : capteur S-2511-003 (CV-2210), lot 2025-11 » et « OT-2026-0874 : rame 7, ... ».",
+  "questions": [
+    {
+      "id": "S1",
+      "question": "Que faut-il faire avant de remettre la rame 12 en service ?",
+      "profil": "securite",
+      "faits": [
+        {"fait": "le capteur de l'essieu 4 est du lot 2025-11", "fragments": ["Rame 12, essieu 4", "lot 2025-11"], "ou": [["| 12 | 4 |"]]},
+        {"fait": "remplacer le capteur avant d'inspecter le bogie", "fragments": ["doit précéder l'inspection du bogie"]},
+        {"fait": "seul un CV-2210 du lot 2026-03 ou postérieur est accepté", "fragments": ["lot 2026-03 ou d'un lot postérieur"]},
+        {"fait": "essai du signal de vitesse au banc, consigné dans la GMAO", "fragments": ["essai du signal de vitesse au banc"]},
+        {"fait": "la pose : entrefer réglé à 0,8 mm", "fragments": ["entrefer", "0,8 mm"]}
+      ]
+    },
+    {
+      "id": "S2",
+      "question": "Quelles rames portent encore un capteur du lot visé par la note NS-2026-14 ?",
+      "profil": "securite",
+      "faits": [
+        {"fait": "rame 4, essieux 1 et 3", "fragments": ["Rame 4, essieu 1", "Rame 4, essieu 3"], "ou": [["| 4 | 1 et 3 |"]]},
+        {"fait": "rame 12, essieu 4", "fragments": ["Rame 12, essieu 4"], "ou": [["| 12 | 4 |"]]},
+        {"fait": "rame 15, essieux 1, 2 et 4", "fragments": ["Rame 15, essieu 1", "Rame 15, essieu 2", "Rame 15, essieu 4"], "ou": [["| 15 | 1, 2 et 4 |"]]}
+      ]
+    },
+    {
+      "id": "S3",
+      "question": "Sur quelle rame est intervenu l'ordre de travail OT-2026-0874, et selon quelle procédure ?",
+      "profil": "technicien",
+      "faits": [
+        {"fait": "la rame 7 (le rapport écrit 27)", "fragments": ["OT-2026-0874 : rame 7"]},
+        {"fait": "la procédure PR-MAINT-0412 version 3", "fragments": ["PR-MAINT-0412 version 3"]},
+        {"fait": "épaisseur minimale relevée : 20,1 mm", "fragments": ["épaisseur minimale relevée 20,1 mm"]}
+      ]
+    },
+    {
+      "id": "S4",
+      "question": "Que demande la note de sécurité sur le lot 2025-11, et avant quelle date ?",
+      "profil": "securite",
+      "faits": [
+        {"fait": "le défaut : un jeu de fixation sur le support", "fragments": ["jeu de fixation sur leur support"]},
+        {"fait": "contrôler au plus tard le 15 décembre 2026", "fragments": ["au plus tard le 15 décembre 2026"]},
+        {"fait": "remplacer par un lot 2026-03 ou postérieur", "fragments": ["lot 2026-03 ou d'un lot postérieur"]}
+      ]
+    },
+    {
+      "id": "S5",
+      "question": "Quelle procédure suivre pour remplacer les capteurs de vitesse de la rame 15 ?",
+      "profil": "technicien",
+      "faits": [
+        {"fait": "les capteurs de la rame 15 sont du lot 2025-11", "fragments": ["Rame 15, essieu 1", "lot 2025-11"]},
+        {"fait": "le retour d'expérience renvoie à PR-MAINT-0421", "fragments": ["remplacés selon la procédure PR-MAINT-0421"]},
+        {"fait": "la pose : entrefer réglé à 0,8 mm", "fragments": ["entrefer", "0,8 mm"]}
+      ]
+    }
+  ]
+}

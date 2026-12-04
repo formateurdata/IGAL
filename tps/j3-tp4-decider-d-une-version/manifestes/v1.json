@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "description": "La version en production : le modèle et le prompt du jour 2.",
+  "modele": "à compléter : l'identifiant exact donné par le formateur",
+  "hebergeur": null,
+  "parametres": {},
+  "prompt": "j2-S19-v1",
+  "corpus": "j2-corpus du 20 novembre 2026 : 20 documents",
+  "index": "ChromaDB corpus : 117 extraits, text-embedding-3-small, cosinus",
+  "graphe": "TP 1 du 30 novembre 2026 (non interrogé par ce jeu)",
+  "recherche": {"k": 5, "filtre": "statut en vigueur, droits dans les habilitations"},
+  "jeu_reference": "questions_reference du jour 2, version 1 : 8 questions",
+  "prix": {"entree": "à compléter", "sortie": "à compléter", "unite": "dollars par million de tokens"}
+}
